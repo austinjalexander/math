@@ -180,7 +180,7 @@ Use sigma-algebras, measures, Lebesgue integration, convergence theorems, condit
 
 **Evidence target:** Explain the definitions and assumptions, solve or prove representative new problems, and complete an authored timed assessment plus learner reflection. Detailed lesson sets and rubrics remain to author.
 
-## Phase 5: Abstract algebra, topology, and number theory
+## Phase 5: Abstract algebra, topology, number theory, and categories
 
 [Phase map](../notes/phase-5-abstract-structures/README.md).
 
@@ -223,6 +223,14 @@ Prove results about open/closed sets, continuity, compactness, connectedness, pr
 Prove divisibility/congruence results; use Euclidean algorithms, modular arithmetic, Diophantine equations, and elementary prime arguments.
 
 **Evidence target:** Explain the definitions and assumptions, solve or prove representative new problems, and complete an authored timed assessment plus learner reflection. Detailed lesson sets and rubrics remain to author.
+
+### 5f Category theory
+
+**Prerequisites:** Relevant **1c** sets, functions, quantifiers, and direct proofs; function notation from **1b**. No calculus prerequisite. Add **5a/5b/5c/5d** as needed for the pure mathematics examples; programming and applied branches have their own entry skills.
+
+Specify categories, isomorphisms, functors, natural transformations, and equivalences; prove universal properties and construct limits/colimits; use representability, Yoneda, adjunctions, and monads. Follow the [shared core and three branches](../notes/phase-5-abstract-structures/category-theory/README.md).
+
+**Evidence target:** Complete the eight core units' required work, timed unaided assessments, and dated learner-authored reflections, including a core synthesis assessment. Only [objects, arrows, and composition](../notes/phase-5-abstract-structures/category-theory/01-objects-arrows-composition/README.md) is authored; later units and the broad synthesis rubric remain planned. Optional branch projects require separately agreed scopes and rubrics and are not part of this topic's gate. Authoring establishes no learner mastery.
 
 ## Phase 6: Advanced connections and independent work
 
@@ -267,3 +275,11 @@ Analyze complexity, graph algorithms, information measures, and algebraic/numeri
 Formulate a question, trace sources, prove or compute a result, validate it independently, and write limitations and reproducible evidence.
 
 **Evidence target:** Explain the definitions and assumptions, solve or prove representative new problems, and complete an authored timed assessment plus learner reflection. Detailed lesson sets and rubrics remain to author.
+
+## Ownership of linked preparation and applications
+
+Follow [repository boundaries](REPOSITORY_BOUNDARIES.md). Retained curriculum
+IDs describe coverage/prerequisite connections. Mathematical core lessons and
+progress live in math; physical theory in physics; information/engineering
+applications in quantum; apparatus and investigation execution in experiments.
+Use the owner’s evidence rather than assigning overlapping full courses.

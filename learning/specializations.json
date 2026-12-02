@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "unaffiliated_course_records": [],
+  "source_check": {
+    "checked_on": "2026-12-01",
+    "roam_pages": [
+      {
+        "title": "Coursera",
+        "url": "https://roamresearch.com/#/app/omnia-aja/page/NFJN_2ONG"
+      }
+    ],
+    "note": "Focused read-only Roam searches for Coursera and specialization, plus the Coursera page: finance/news links and unrelated courses found; no matching physics specialization membership. Existing topic-specific checks remain in provider records. This is not a complete graph inventory; no graph writes. Public official course cards establish membership. Quantum Optics 1 and 2 list no specialization affiliation on their inspected course pages, so no parent is invented."
+  },
+  "specializations": [
+    {
+      "id": "cu-probability-statistics",
+      "title": "Foundations of Probability and Statistics",
+      "provider": "University of Colorado Boulder",
+      "url": "https://www.coursera.org/specializations/foundations-probability-statistics",
+      "record": "external-courses/cu-boulder-foundations-probability-statistics.md",
+      "domains": [
+        "mathematics",
+        "computation"
+      ],
+      "scope": "full-path",
+      "course_count": 3,
+      "verified_on": "2026-12-01",
+      "source_note": "Official Coursera specialization course cards checked December 1, 2026; membership and order only, not account enrollment or progress.",
+      "courses": [
+        {
+          "id": "cu-probability",
+          "title": "Probability Foundations for Data Science and AI",
+          "url": "https://www.coursera.org/learn/probability-theory-foundation-for-data-science",
+          "order": 1,
+          "domain": "mathematics",
+          "record": "external-courses/cu-boulder-foundations-probability-statistics.md"
+        },
+        {
+          "id": "cu-markov-monte-carlo",
+          "title": "Discrete-Time Markov Chains and Monte Carlo Methods",
+          "url": "https://www.coursera.org/learn/discrete-time-markov-chains-monte-carlo-methods",
+          "order": 2,
+          "domain": "computation",
+          "record": "external-courses/cu-boulder-foundations-probability-statistics.md"
+        },
+        {
+          "id": "cu-statistical-estimation",
+          "title": "Statistical Estimation for Data Science and AI",
+          "url": "https://www.coursera.org/learn/statistical-inference-for-estimation-in-data-science",
+          "order": 3,
+          "domain": "mathematics",
+          "record": "external-courses/cu-boulder-foundations-probability-statistics.md"
+        }
+      ]
+    }
+  ]
+}

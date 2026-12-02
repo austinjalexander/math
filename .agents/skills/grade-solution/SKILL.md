@@ -5,6 +5,12 @@ description: Grades a learner's mathematical or computational solution with a ve
 
 # Grade an attempted solution
 
+Before selecting a destination or recording work, follow
+[repository ownership](../../../docs/REPOSITORY_BOUNDARIES.md). If the selected
+record is an old-path pointer, continue at its canonical owner; keep only this
+repository’s application bridge. Do not duplicate a course or learner stream.
+
+
 Read `AGENTS.md`, `docs/agents/PROFILE.md`, `docs/agents/tutoring.md`, and the relevant problem/notes. Use a separate answer key to verify after the learner's attempt. For a numerical result, inspect model assumptions and conventions, not just the final number.
 
 Return these five pieces:

@@ -31,3 +31,9 @@ This lesson starts the [foundation phase](../README.md). Later 1c lessons will a
 For every integer $n$, if $n$ is odd, then $5n+2$ is odd. Identify the domain, hypothesis, and conclusion. Prove the claim directly from the definition of odd, supply an explicit integer witness for the conclusion, and explain why three successful numerical examples would not prove the claim.
 
 Use no notes, tutor, solutions, or computer. Pass only with a valid argument for arbitrary permitted $n$, a justified integer witness, and a correct explanation of why examples are insufficient. Record actual elapsed time and assistance; then supply your own dated 2–4 sentence reflection after grading.
+
+## Earlier physics lesson variant
+
+The [earlier lesson set](earlier-physics-variant/README.md) is preserved for
+optional alternative examples and exercises. This entry and its learner log
+remain the selected lesson and mastery record; do not assign both sets.

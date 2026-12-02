@@ -5,6 +5,12 @@ description: Runs an interactive curriculum tutoring session with prerequisite c
 
 # Tutor a session
 
+Before selecting a destination or recording work, follow
+[repository ownership](../../../docs/REPOSITORY_BOUNDARIES.md). If the selected
+record is an old-path pointer, continue at its canonical owner; keep only this
+repository’s application bridge. Do not duplicate a course or learner stream.
+
+
 Read `AGENTS.md`, `docs/agents/PROFILE.md`, and `docs/agents/tutoring.md` from the repository root. Read `PROGRESS.md`, the target module README and notes, and the latest relevant log. If the learner asks for new content, use `author-module`; for a submitted attempt, use `grade-solution`.
 
 1. **Frame (~5 min).** Name the curriculum section and module path; select one objective and agree on a session-sized outcome. Follow the profile's time budget.

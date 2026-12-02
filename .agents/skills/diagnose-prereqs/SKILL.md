@@ -5,6 +5,12 @@ description: Assesses readiness for a curriculum topic using a short timed prere
 
 # Diagnose prerequisite readiness
 
+Before selecting a destination or recording work, follow
+[repository ownership](../../../docs/REPOSITORY_BOUNDARIES.md). If the selected
+record is an old-path pointer, continue at its canonical owner; keep only this
+repository’s application bridge. Do not duplicate a course or learner stream.
+
+
 Read `AGENTS.md`, `docs/agents/PROFILE.md`, `docs/agents/tutoring.md`, `PROGRESS.md`, and the target module/course README. Recent completed prerequisite exit evidence can satisfy readiness without another quiz.
 
 1. Identify unchecked or unsupported prerequisites. If the profile names an entry diagnostic suitable for this request, use its existing questions and rubric rather than creating a competing assessment.

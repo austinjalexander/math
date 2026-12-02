@@ -10,9 +10,10 @@ A topic requires studied notes, all required attempts/corrections, its stated ti
 
 - Selected route: not yet recorded.
 - Available study time: not yet recorded; coordinate with other study.
-- Current session: prerequisite checks for [direct proofs](notes/phase-1-foundations/01-statements-direct-proofs/README.md).
-- Next action: evaluate the original and expanded expressions at $k=-2$ to check substitution and signed-integer arithmetic.
+- Session status: paused at the learner's request on December 1, 2026, during prerequisite checks for [direct proofs](notes/phase-1-foundations/01-statements-direct-proofs/README.md). See the [pause checkpoint](notes/phase-1-foundations/01-statements-direct-proofs/learner-work.md#december-1-2026--pause-checkpoint).
+- Resume here: evaluate both $(2k+1)^2$ and $4k^2+4k+1$ at $k=-2$, showing the arithmetic for each. This question was presented but has not been answered in this chat; do not supply its answer before the learner attempts it.
 - Authored lesson: direct proofs, a first part of **1c**, not the full logic/proof topic.
+- Category theory preparation (December 1, 2026): [5f learning paths](notes/phase-5-abstract-structures/category-theory/README.md) and [the first module](notes/phase-5-abstract-structures/category-theory/01-objects-arrows-composition/README.md) are authored. Branch preference and prerequisite readiness remain unknown; no category theory attempt, timed assessment, or reflection is recorded. The existing direct-proofs next action remains pending.
 - Learner evidence: one correct binomial-expansion prerequisite attempt on October 27, 2026; [work and feedback](notes/phase-1-foundations/01-statements-direct-proofs/learner-work.md). Timing and outside assistance were not reported; no exit assessment or learner reflection yet.
 
 ## Topic gates
@@ -49,13 +50,14 @@ A topic requires studied notes, all required attempts/corrections, its stated ti
 - [ ] **4d** [Statistics and inference](notes/phase-4-analysis-probability/README.md#4d-statistics-and-inference) — evidence pending.
 - [ ] **4e** [Measure, integration, and stochastic processes](notes/phase-4-analysis-probability/README.md#4e-measure-integration-and-stochastic-processes) — evidence pending.
 
-### Phase 5: Abstract algebra, topology, and number theory
+### Phase 5: Abstract algebra, topology, number theory, and categories
 
 - [ ] **5a** [Proof-based linear algebra](notes/phase-5-abstract-structures/README.md#5a-proof-based-linear-algebra) — evidence pending.
 - [ ] **5b** [Groups and symmetry](notes/phase-5-abstract-structures/README.md#5b-groups-and-symmetry) — evidence pending.
 - [ ] **5c** [Rings, fields, and Galois theory](notes/phase-5-abstract-structures/README.md#5c-rings-fields-and-galois-theory) — evidence pending.
 - [ ] **5d** [Topology and metric spaces](notes/phase-5-abstract-structures/README.md#5d-topology-and-metric-spaces) — evidence pending.
 - [ ] **5e** [Number theory](notes/phase-5-abstract-structures/README.md#5e-number-theory) — evidence pending.
+- [ ] **5f** [Category theory](notes/phase-5-abstract-structures/README.md#5f-category-theory) — first module authored; all learner evidence pending. Later core units and synthesis remain to author.
 
 ### Phase 6: Advanced connections and independent work
 
@@ -74,3 +76,11 @@ Use [the learner-log template](templates/learner-log-template.md) for future ses
 ## Prerequisite repair and reviews
 
 No gaps, review dates, or diagnostic scores have been established. Record only observed or learner-reported evidence, identifying its source.
+
+## Cross-repository evidence ownership
+
+See [repository boundaries](docs/REPOSITORY_BOUNDARIES.md). Mathematics topic
+mastery is recorded in math; quantum-information/engineering mastery in quantum;
+physical topic mastery here follows the owning curriculum; experiment outcomes
+are recorded in experiments. Linked prerequisites and retained curriculum IDs
+are crosswalks, not duplicate completed work. This transfer checks no boxes.

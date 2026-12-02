@@ -5,7 +5,15 @@ description: Track outside mathematics courses, map them to local objectives, an
 
 # Integrate an external mathematics course
 
+Before selecting a destination or recording work, follow
+[repository ownership](../../../docs/REPOSITORY_BOUNDARIES.md). If the selected
+record is an old-path pointer, continue at its canonical owner; keep only this
+repository’s application bridge. Do not duplicate a course or learner stream.
+
+
 Read `AGENTS.md`, `docs/agents/PROFILE.md`, `EXTERNAL_COURSES.md`, and any existing provider record. For planning, also read local objectives, progress evidence, and available capacity.
+
+When gathering or selecting course resources, follow [resource gathering](../../../docs/agents/PROFILE.md#resource-gathering): check relevant Roam Research bookmarks and notes alongside local records even if Roam was not named. Keep this read-only discovery distinct from the authorized progress-import workflow below.
 
 Create a record from `templates/external-course-template.md` only when a course is adopted or needs tracking. Record the source URL/edition, integration role, inspected scope, access limits, exact resume point, and known evidence. Keep candidate resources separate from adopted courses. Verify public source material before assigning section/page/exercise numbers; do not infer enrollment, restricted-content access, or completion from a public page.
 

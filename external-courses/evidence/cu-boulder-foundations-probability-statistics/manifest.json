@@ -1,0 +1,45 @@
+{
+  "source": "Learner-supplied screenshots; originals preserved unchanged. Capture/activity date unknown.",
+  "files": [
+    {
+      "file": "2026-11-30-course-resources.png",
+      "source_attachment": "codex-clipboard-8a93678d-20c1-4d73-b5af-4e859b399292.png",
+      "bytes": 649833,
+      "sha256": "532f8e210823f5159f7b3245a1c821eea5f31a9e776db442810feb686d33b83b",
+      "received_on": "2026-11-30",
+      "activity_date": null
+    },
+    {
+      "file": "2026-11-30-intro-probability-video.png",
+      "source_attachment": "codex-clipboard-ff487228-439b-488f-badd-661f17f52aa9.png",
+      "bytes": 1356308,
+      "sha256": "4aa76c8102b6462711ec492b1c4b16fb9f51c619f4495842a6f6630ac9fe93cc",
+      "received_on": "2026-11-30",
+      "activity_date": null
+    },
+    {
+      "file": "2026-11-30-book-naive-probability.png",
+      "source_attachment": "codex-clipboard-629c69b5-fcce-429c-8e67-9640e0ded8fa.png",
+      "bytes": 715080,
+      "sha256": "03cc665de8ee602c770e38587a6c9735cf330855ee6cbfd0b05d49e87d81540e",
+      "received_on": "2026-11-30",
+      "activity_date": null
+    },
+    {
+      "file": "2026-12-01-axioms-video.png",
+      "source_attachment": "codex-clipboard-9bbe9be1-b73e-4916-a377-41796f107ff8.png",
+      "bytes": 709560,
+      "sha256": "657eb89fc83f84e57a7a398a3309f200cdc892da7aceaa372109d331406bf6ac",
+      "received_on": "2026-12-01",
+      "activity_date": null
+    },
+    {
+      "file": "2026-12-01-book-multiplication-rule.png",
+      "source_attachment": "codex-clipboard-8f5d39bc-b25c-42fe-b994-14d9be0fc5bd.png",
+      "bytes": 669206,
+      "sha256": "2c6ee30da06fbccbdd91dc91c3b2c682947496cf6eb43bd81ef84067d74a5cd9",
+      "received_on": "2026-12-01",
+      "activity_date": null
+    }
+  ]
+}

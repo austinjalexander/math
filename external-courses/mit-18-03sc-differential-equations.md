@@ -28,3 +28,9 @@ The source documents reading notes and bookmarks. Evidence for the **3a** and **
 
 - **First checkpoint · 25 minutes.** Use **Week 1 → In-class activity 1** on RLC circuits and the transfer function after reviewing the relevant 18.03 ODE work. The RLC activity loaded in the November 13 public check, and the ODE review entry did not. Label the input, output and initial conditions in an example and state the role of zero initial conditions in defining the transfer function.
 - **Later sequence.** Use Week 1 pole diagrams and Week 2 Laplace transforms and applications to differential equations. Continue to impulse response and Week 6 convolution. Compare one simple response with a direct ODE solution before using the method in a detector or controls model.
+
+## Related edition
+
+See [the physics-origin companion record](mit-18-03-differential-equations-spring-2010.md) for its distinct video/written
+editions and guided practice. Preserve each edition’s resume points; this link
+does not establish a second course allocation or new study.

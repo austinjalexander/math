@@ -11,6 +11,8 @@ Follow the user's current request. Use teaching workflows for study, diagnostics
 
 ## Evidence and scope
 
+- When gathering or recommending mathematics resources, check the user's Roam Research graph as well as local resource/course records before selecting sources. Follow [resource gathering](docs/agents/PROFILE.md#resource-gathering); report any access limitation rather than silently skipping Roam.
+- For questions about a book's example, exercise, equation, figure, or passage, follow [context for book questions](docs/agents/book-context.md): first use the organization repo's catalog to locate a PDF and read the relevant context before answering. Resolve terse references from available book/edition records before asking the user to supply context.
 - Generated lessons, reference programs, notebook outputs, and course-page visits are preparation artifacts, not learner mastery.
 - A module requires completed/corrected required work, a passed stated timed unaided assessment, and the learner's own dated 2–4 sentence reflection. Broad topics require their full assessed scope, not one introductory lesson.
 - Record actual evidence paths, assistance, and timing. Never invent attempts, scores, elapsed time, reflections, provider progress, or account access. Readiness diagnostics do not complete prerequisite modules.
@@ -23,3 +25,17 @@ Follow the user's current request. Use teaching workflows for study, diagnostics
 ## Configuration maintenance
 
 Canonical behavior lives here, in `docs/agents/`, and in `.agents/skills/`. `.cursor/rules/` and `CLAUDE.md` are small adapters; `.claude/skills/` links to canonical local skill folders. This repository is self-contained; do not link configuration or runtime code to sibling repositories or modify global settings. Run `python3 tools/agent_config.py check` after configuration changes.
+
+## Repository ownership and handoffs
+
+Follow [repository boundaries](docs/REPOSITORY_BOUNDARIES.md) before adding or
+relocating overlapping study or investigation records. Use the local
+[repository-handoff skill](.agents/skills/repository-handoff/SKILL.md). Content
+links between repos are allowed; configuration and runtime dependencies stay local.
+
+## Keep the dashboard current
+
+Follow [the dashboard guide](docs/LEARNING_DASHBOARD.md) and local
+learning-dashboard skill after learner, path, course or next-action changes.
+Save canonical evidence first, preserve dates/positions/unknowns, rebuild
+`learning/dashboard.html`, and verify the exact stop. A transfer is no study event.

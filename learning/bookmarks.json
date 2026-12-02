@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "title": "Mathematics learning dashboard",
+  "scope": "Canonical mathematics courses, methods, learner evidence and resume points; physics and quantum applications link here.",
+  "budget": "Count reused mathematics within existing shared study capacity; no separate math allocation has been agreed.",
+  "domains": [
+    {
+      "id": "optics",
+      "label": "Optics & photonics",
+      "description": "Waves, imaging, lasers and optical systems"
+    },
+    {
+      "id": "mathematics",
+      "label": "Mathematics & probability",
+      "description": "Algebra, calculus, ODEs, linear algebra and statistics"
+    },
+    {
+      "id": "computation",
+      "label": "Computation & signals",
+      "description": "Scientific programming, simulation and signal processing"
+    }
+  ],
+  "source_check": {
+    "date": "2026-12-01",
+    "note": "Ownership transfer reuses previously inspected math resource hubs and the canonical course records. No new resource assignment or learner activity inferred.",
+    "links": [],
+    "pages": [
+      {
+        "title": "Math",
+        "url": "https://roamresearch.com/#/app/omnia-aja/page/9HwiK1hI9"
+      },
+      {
+        "title": "Mathematical Physics",
+        "url": "https://roamresearch.com/#/app/omnia-aja/page/dbSA0KDoS"
+      }
+    ]
+  },
+  "focus_bookmark_id": "direct-proofs-practice",
+  "bookmarks": [
+    {
+      "id": "probability-video",
+      "title": "CU Boulder · Axioms of Probability",
+      "domain": "mathematics",
+      "medium": "video",
+      "provider": "CU Boulder / Coursera",
+      "record": "external-courses/cu-boulder-foundations-probability-statistics.md",
+      "url": "https://www.coursera.org/learn/probability-theory-foundation-for-data-science/lecture/Y0Amk/axioms-of-probability",
+      "location": {
+        "course": "Probability Foundations for Data Science and AI",
+        "module": "1",
+        "lesson": "Axioms of Probability",
+        "timestamp": "0:01",
+        "duration": "19:30"
+      },
+      "reported_on": "2026-12-01",
+      "position_observed_on": "2026-12-01",
+      "activity_on": null,
+      "status": "in-progress",
+      "note": "December 1 learner screenshot: Axioms video at 0:01 / 19:30; prior Intro to Probability video now provider-checked. Actual activity date and elapsed study time unknown; no local mastery.",
+      "paths": [
+        "notes/phase-4-analysis-probability/probability-statistics/coursera-foundations/README.md"
+      ],
+      "evidence": "December 1 learner screenshot; actual activity date unknown.",
+      "next_action": "Alternative viewing session: resume at 0:01. Default next task is the concise local lesson; do not assign both in the same 20-minute slot.",
+      "course_id": "cu-probability",
+      "location_dates": {
+        "course": "2026-12-01",
+        "module": "2026-12-01",
+        "lesson": "2026-12-01",
+        "timestamp": "2026-12-01",
+        "duration": "2026-12-01"
+      },
+      "evidence_files": [
+        "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-12-01-axioms-video.png"
+      ],
+      "origin_repository": "physics"
+    },
+    {
+      "id": "probability-book",
+      "title": "Probability! · online beta · selective reference",
+      "domain": "mathematics",
+      "medium": "book",
+      "provider": "bookdown · linked course text",
+      "record": "external-courses/cu-boulder-foundations-probability-statistics.md",
+      "url": "https://bookdown.org/probability/beta/counting.html#naive-probability",
+      "location": {
+        "chapter": "1 — Counting",
+        "section": "Naive Probability → Concept 1.2: Multiplication Rule",
+        "description": "Learner-reported stop at displayed explanation and pizza example; URL fragment remains naive-probability."
+      },
+      "reported_on": "2026-12-01",
+      "position_observed_on": "2026-12-01",
+      "activity_on": null,
+      "status": "in-progress",
+      "note": "December 1 learner reports leaving off here and prefers concise assistant-authored material. Keep this stop as a selective-reference bookmark; no continuous book reading assigned. Printed/PDF pages, prior completed reading and actual activity date unknown.",
+      "paths": [
+        "notes/phase-4-analysis-probability/probability-statistics/coursera-foundations/README.md"
+      ],
+      "evidence": "December 1 learner report and screenshot; actual activity date unknown.",
+      "next_action": "Preserve Concept 1.2 as the last reported book stop. Use the concise local notes instead; return to the book selectively for a specific question, not continuous assigned reading.",
+      "supporting_specialization_id": "cu-probability-statistics",
+      "location_dates": {
+        "chapter": "2026-12-01",
+        "section": "2026-12-01",
+        "description": "2026-12-01"
+      },
+      "evidence_files": [
+        "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-12-01-book-multiplication-rule.png"
+      ],
+      "origin_repository": "physics"
+    },
+    {
+      "id": "mit-ode",
+      "title": "MIT 18.03 · calculus refresh",
+      "domain": "mathematics",
+      "medium": "practice",
+      "provider": "MIT OCW + local guided practice",
+      "record": "external-courses/learner-work/mit-18-03-differential-equations.md",
+      "url": null,
+      "location": {
+        "description": "Derivative meaning → local-change estimate"
+      },
+      "reported_on": "2026-12-01",
+      "position_observed_on": "2026-10-31",
+      "activity_on": null,
+      "status": "ready-to-resume",
+      "note": "Paused at learner request December 1. Last mathematical evidence remains October 31: correct assisted interpretation of y(3)=9 and y′(3)=6 with derivative supplied. The y(3.1) local-change estimate is unanswered. No new reading/viewing position, activity date, elapsed time, reflection, provider completion or mastery reported. Resume only on request.",
+      "paths": [
+        "notes/phase-3-engineering-applied/differential-equations/README.md"
+      ],
+      "evidence": "October 31 handwritten guided derivative interpretation; December 1 pause request. Exact unanswered transfer and assistance recorded in canonical learner log.",
+      "next_action": "Paused at learner request. On resumption only: estimate y(3.1) from y(3)=9 and y′(3)=6 using the supplied small-change rule, without first squaring 3.1. Await the learner answer; offer staged hints if requested.",
+      "origin_repository": "physics"
+    },
+    {
+      "id": "probability-local-reading",
+      "title": "Events, axioms and counting · concise local lesson",
+      "domain": "mathematics",
+      "medium": "reading",
+      "provider": "Physics repository · original learning material",
+      "record": "notes/phase-4-analysis-probability/probability-statistics/01-probability-spaces/notes.md",
+      "url": null,
+      "location": {},
+      "reported_on": "2026-12-01",
+      "position_observed_on": null,
+      "activity_on": null,
+      "status": "planned",
+      "note": "Authored at the learner’s December 1 request for concise material using the book selectively. No lesson reading, attempt, elapsed time or mastery reported. Full unit 2–3 hours inside existing allowance; start with one 20-minute segment.",
+      "paths": [
+        "notes/phase-4-analysis-probability/probability-statistics/01-probability-spaces/README.md",
+        "notes/phase-4-analysis-probability/probability-statistics/coursera-foundations/README.md"
+      ],
+      "evidence": "December 1 request and canonical course/learner records; this is preparation, not learner activity.",
+      "next_action": "Spend up to 20 minutes on notes §§1–3 and practice 1–3, keeping solutions closed until attempts. Replace overlapping probability reading; report a question or actual stopping point.",
+      "supporting_specialization_id": "cu-probability-statistics",
+      "origin_repository": "physics"
+    },
+    {
+      "id": "mit-linear-algebra-practice",
+      "title": "MIT 18.06 · guided systems refresher",
+      "domain": "mathematics",
+      "medium": "practice",
+      "provider": "Local guided practice alongside MIT OCW 18.06SC",
+      "record": "external-courses/learner-work/mit-18-06-linear-algebra.md",
+      "url": null,
+      "location": {
+        "description": "Rusty systems background reported; guided addition prompt pending: x+y=10, x-y=2."
+      },
+      "reported_on": "2026-12-01",
+      "position_observed_on": "2026-12-01",
+      "activity_on": null,
+      "status": "ready-to-resume",
+      "note": "Paused at learner request December 1. Exact stop unchanged: x+y=10 and x-y=2; what equation remains after adding? Tutor already supplied the cancellation hint. No learner calculation, reading/viewing progress, elapsed time, assessment result or mastery reported; resume only on request.",
+      "paths": [
+        "notes/phase-2-calculus-linear-algebra/linear-algebra/README.md"
+      ],
+      "evidence": "December 1 chat self-report and canonical learner log; assistant prompt is pending, not an attempt.",
+      "next_action": "Paused by request. Only when the learner resumes: add the left sides and right sides of x+y=10 and x-y=2; what equation remains? Cancellation hint already supplied. Await the response before further coaching; use existing foundation practice time.",
+      "origin_repository": "physics"
+    },
+    {
+      "id": "algebra-thin-lens-practice",
+      "title": "Algebra to optics · thin-lens distances",
+      "domain": "optics",
+      "medium": "practice",
+      "provider": "Local guided algebra / O0–B1 optics preparation",
+      "record": "notes/phase-1-foundations/precalculus/01-algebra/learner-work.md#december-1-2026--paused-at-learner-request",
+      "url": null,
+      "location": {
+        "exercise": "Thin-lens example: f = 10 cm, object distance = 30 cm, image distance = 15 cm",
+        "description": "Correct calculation saved; image-beyond-focus explanation and diagram supplied; learner explanation pending."
+      },
+      "reported_on": "2026-12-01",
+      "position_observed_on": "2026-10-27",
+      "activity_on": null,
+      "status": "ready-to-resume",
+      "note": "Paused explicitly December 1. Last submitted calculation remains October 27; earlier algebra answers also preserved. Tutor explained why the image can form beyond F and supplied the farther-object qualitative result. Neither explanation has been restated by the learner; the earlier prediction is exposed to instruction. No new study, timing, independent assessment, reflection or mastery credited. Resume only on request.",
+      "paths": [
+        "notes/phase-1-foundations/precalculus/01-algebra/README.md"
+      ],
+      "evidence": "October 16/20/27 handwritten submissions, subsequent diagram/concept explanation, and December 1 pause note in the canonical learner log.",
+      "evidence_files": [
+        "notes/phase-1-foundations/precalculus/01-algebra/learner-work.md",
+        "notes/phase-1-foundations/precalculus/01-algebra/figures/lens-distances.png",
+        "notes/phase-1-foundations/precalculus/01-algebra/figures/lens-distances.svg"
+      ],
+      "next_action": "Paused by request. When returning, reopen the saved diagram and ask the learner to explain why the image is at 15 cm while F is at 10 cm. Wait for their own explanation; follow with the effect of increased object distance if useful. Guided consolidation, not an untouched unaided assessment. No work scheduled during the pause.",
+      "origin_repository": "physics"
+    },
+    {
+      "id": "direct-proofs-practice",
+      "title": "Direct proofs · paused prerequisite check",
+      "domain": "mathematics",
+      "medium": "practice",
+      "provider": "Local mathematics tutoring",
+      "record": "notes/phase-1-foundations/01-statements-direct-proofs/learner-work.md#december-1-2026--pause-checkpoint",
+      "url": null,
+      "location": {
+        "exercise": "Evaluate both (2k+1)^2 and 4k^2+4k+1 at k = -2; show the arithmetic for each."
+      },
+      "reported_on": "2026-12-01",
+      "position_observed_on": "2026-10-27",
+      "activity_on": null,
+      "status": "ready-to-resume",
+      "note": "Paused December 1. The October 27 expansion was correct; the substitution question remains unanswered. No new attempt, assessment timing, reflection or mastery recorded.",
+      "paths": [
+        "notes/phase-1-foundations/01-statements-direct-proofs/README.md"
+      ],
+      "evidence": "Existing October 27 learner handwriting and December 1 pause checkpoint; imported into the new dashboard without a study event.",
+      "evidence_files": [
+        "notes/phase-1-foundations/01-statements-direct-proofs/learner-work/2026-10-27-algebra-expansion.png"
+      ],
+      "next_action": "Resume only on request: present the saved substitution prompt and wait for the learner’s arithmetic before giving feedback."
+    }
+  ],
+  "history": [
+    {
+      "bookmark_id": "probability-video",
+      "reported_on": "2026-12-01",
+      "previous_location": {
+        "course": "Probability Theory: Foundation for Data Science",
+        "module": "1",
+        "lesson": "Intro to Probability",
+        "timestamp": "0:22",
+        "duration": "13:57"
+      },
+      "note": "December 1 learner screenshot: Axioms video at 0:01 / 19:30; prior Intro to Probability video now provider-checked. Actual activity date and elapsed study time unknown; no local mastery.",
+      "url": "https://www.coursera.org/learn/probability-theory-foundation-for-data-science/lecture/Y0Amk/axioms-of-probability",
+      "status": "in-progress",
+      "location": {
+        "course": "Probability Foundations for Data Science and AI",
+        "module": "1",
+        "lesson": "Axioms of Probability",
+        "timestamp": "0:01",
+        "duration": "19:30"
+      }
+    },
+    {
+      "bookmark_id": "probability-book",
+      "reported_on": "2026-12-01",
+      "previous_location": {
+        "chapter": "1",
+        "section": "Naive Probability"
+      },
+      "note": "December 1 learner reports leaving off here and prefers concise assistant-authored material. Keep this stop as a selective-reference bookmark; no continuous book reading assigned. Printed/PDF pages, prior completed reading and actual activity date unknown.",
+      "location": {
+        "chapter": "1 — Counting",
+        "section": "Naive Probability → Concept 1.2: Multiplication Rule",
+        "description": "Learner-reported stop at displayed explanation and pizza example; URL fragment remains naive-probability."
+      }
+    },
+    {
+      "bookmark_id": "mit-ode",
+      "reported_on": "2026-12-01",
+      "previous_location": {
+        "description": "Derivative meaning → local-change estimate"
+      },
+      "note": "Paused at learner request December 1. Last mathematical evidence remains October 31: correct assisted interpretation of y(3)=9 and y′(3)=6 with derivative supplied. The y(3.1) local-change estimate is unanswered. No new reading/viewing position, activity date, elapsed time, reflection, provider completion or mastery reported. Resume only on request.",
+      "status": "ready-to-resume"
+    },
+    {
+      "bookmark_id": "mit-linear-algebra-practice",
+      "reported_on": "2026-12-01",
+      "previous_location": {
+        "description": "Rusty systems background reported; guided addition prompt pending: x+y=10, x-y=2."
+      },
+      "note": "Paused at learner request December 1. Exact stop unchanged: x+y=10 and x-y=2; what equation remains after adding? Tutor already supplied the cancellation hint. No learner calculation, reading/viewing progress, elapsed time, assessment result or mastery reported; resume only on request.",
+      "status": "ready-to-resume"
+    }
+  ],
+  "recommendations": [
+    {
+      "bookmark_id": "direct-proofs-practice",
+      "title": "Resume the saved proof prerequisite question",
+      "label": "Paused · only on request",
+      "minutes": "5–10 minutes",
+      "reason": "The mathematics session was explicitly paused December 1; the pending substitution question has no learner answer.",
+      "task": "Present the saved k = -2 prompt and await the arithmetic; do not supply its answer first.",
+      "replaces": "Use existing foundation capacity; no additional weekly allocation."
+    },
+    {
+      "bookmark_id": "mit-linear-algebra-practice",
+      "label": "Paused · resume when selected",
+      "title": "Add two equations to eliminate a variable",
+      "minutes": "5–10 min proposed",
+      "reason": "Learner explicitly paused December 1; rusty self-report is the only learner evidence. The first guided calculation is unanswered.",
+      "task": "On learner resumption only: return to x+y=10 and x-y=2 and ask what equation remains after addition. The cancellation hint was already supplied; await the response.",
+      "replaces": "Overlapping foundation practice within shared 8–10 hours/week; other subject continuations remain alternatives."
+    },
+    {
+      "bookmark_id": "probability-local-reading",
+      "label": "Start the concise probability lesson",
+      "title": "Events, axioms and counting",
+      "minutes": "20 min proposed",
+      "reason": "December 1 learner prefers original concise learning material over continuous Probability! reading. New notes are authored, not yet studied.",
+      "task": "Read notes §§1–3 and attempt problems 1–3; open solutions only after attempts. Record an actual stop/question.",
+      "replaces": "Overlapping probability reading within shared 8–10 hours/week; choose this or a video continuation."
+    },
+    {
+      "bookmark_id": "probability-video",
+      "label": "Alternative probability video continuation",
+      "title": "Axioms of Probability",
+      "minutes": "Up to 20 min proposed",
+      "reason": "December 1 screenshot shows the exact lecture at 0:01 / 19:30; the preceding introductory video is provider-checked.",
+      "task": "Resume from 0:01 in a separate existing slot; explain what a probability law adds to a list of outcomes and report the actual stop.",
+      "replaces": "Another existing application/course slot; not extra time on top of the local lesson."
+    },
+    {
+      "bookmark_id": "mit-ode",
+      "label": "Paused · resume only on request",
+      "title": "Resume the saved calculus question",
+      "minutes": "5–10 min proposed on resumption",
+      "reason": "Paused December 1. The October 31 assisted derivative interpretation is correct; the local-change estimate remains unanswered. No new calculus readiness inferred.",
+      "task": "Paused at learner request. On resumption only: estimate y(3.1) from y(3)=9 and y′(3)=6 using the supplied small-change rule, without first squaring 3.1. Await the learner answer; offer staged hints if requested.",
+      "replaces": "Overlapping calculus/application work within the shared weekly budget; an alternative to other continuations."
+    },
+    {
+      "bookmark_id": "algebra-thin-lens-practice",
+      "label": "Paused · resume when selected",
+      "title": "Explain focal point versus image position",
+      "minutes": "5–10 min proposed on return",
+      "reason": "Correct thin-lens calculation is recorded; the subsequent ray explanation was supplied by the tutor and learner understanding remains unconfirmed. Explicitly paused December 1.",
+      "task": "On resumption only, use the saved ray diagram to explain the 10 cm focal point and 15 cm real image in the learner’s own words; wait for the response.",
+      "replaces": "Existing foundation/optics practice inside shared 8–10 hours/week; all other continuations remain alternatives."
+    }
+  ],
+  "ownership_note": "December 1 ownership reorganization; transferred streams retain their original report/position/activity dates. See docs/REPOSITORY_BOUNDARIES.md."
+}
