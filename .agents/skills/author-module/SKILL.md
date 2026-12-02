@@ -5,7 +5,15 @@ description: Authors a curriculum subtopic with README, notes, problems, separat
 
 # Author a curriculum module
 
+Before selecting a destination or recording work, follow
+[repository ownership](../../../docs/REPOSITORY_BOUNDARIES.md). If the selected
+record is an old-path pointer, continue at its canonical owner; keep only this
+repository’s application bridge. Do not duplicate a course or learner stream.
+
+
 Read `AGENTS.md`, `docs/agents/PROFILE.md`, `docs/agents/module-structure.md`, and `docs/agents/math-and-code-style.md`. Read all four files in the profile's reference module, the relevant curriculum/study-plan sections, selected resources, and parent course README.
+
+Before selecting lesson sources, follow [resource gathering](../../../docs/agents/PROFILE.md#resource-gathering), including a topic-focused Roam Research check. Use relevant saved resources and preferences, cite their source pages/blocks, and report access limits.
 
 1. Locate the correct course/phase and create `NN-topic-slug/` following its existing names. Preserve existing drafts and learner work.
 2. Draft `README.md`: framing, prerequisites, concrete verb-first objectives, file links, study-time estimate, and an achievable unaided exit test with a time limit.

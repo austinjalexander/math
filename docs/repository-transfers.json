@@ -1,0 +1,1789 @@
+{
+  "schema_version": 1,
+  "adopted_on": "2026-12-01",
+  "repository": "math",
+  "repositories": {
+    "physics": {
+      "checkout": "../physics",
+      "url": "https://github.com/austinjalexander/physics"
+    },
+    "math": {
+      "checkout": ".",
+      "url": "https://github.com/austinjalexander/math"
+    },
+    "quantum": {
+      "checkout": "../../nicewrk/quantum",
+      "url": "https://github.com/nicewrk/quantum"
+    },
+    "experiments": {
+      "checkout": "../../nicewrk/experiments",
+      "url": "https://github.com/nicewrk/experiments"
+    }
+  },
+  "transfers": [
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/README.md",
+      "original_sha256": "a8785f0ecfcf6d5efd05ea31a423dc30cc322e56ddc6e90c8f2b2c188b20c57a",
+      "source_state": "redirect",
+      "destination_sha256": "2bd93582113e5df8a8cac8c027dcae86eb3097297e434ec067e1ed8a3a722ea7"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/01-algebra/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/01-algebra/README.md",
+      "original_sha256": "271c8a6df0faf6586ebcdbf272650ae2bfc6a16ff06fde1ffda51066603bcf85",
+      "source_state": "redirect",
+      "destination_sha256": "271c8a6df0faf6586ebcdbf272650ae2bfc6a16ff06fde1ffda51066603bcf85"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/01-algebra/figures/draw_lens_distances.py",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/01-algebra/figures/draw_lens_distances.py",
+      "original_sha256": "74121c1ee7e5dac787320099b685ecacef87352ad5d9bc789572fda260435466",
+      "source_state": "relocated-asset",
+      "destination_sha256": "5a2a5f278a967f3e861d7d4f3bf5c55b9959269b532a393899564f48b7dbe444"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/01-algebra/figures/lens-distances.png",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/01-algebra/figures/lens-distances.png",
+      "original_sha256": "410502c60aef6e5b81e05f8a359eacdaad80b6cbce342d3ccb3352f51672d4d8",
+      "source_state": "relocated-asset",
+      "destination_sha256": "410502c60aef6e5b81e05f8a359eacdaad80b6cbce342d3ccb3352f51672d4d8"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/01-algebra/figures/lens-distances.svg",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/01-algebra/figures/lens-distances.svg",
+      "original_sha256": "21a81671e5026174197eec2ae39a2e1b37bf19efd6d4d27b280742246392ad82",
+      "source_state": "relocated-asset",
+      "destination_sha256": "21a81671e5026174197eec2ae39a2e1b37bf19efd6d4d27b280742246392ad82"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/01-algebra/learner-work.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/01-algebra/learner-work.md",
+      "original_sha256": "584dff37ca30cb701ecce7d27097190ce2bdf4b098cfaf0f4d998be62e8a0943",
+      "source_state": "redirect",
+      "destination_sha256": "87b5e351b5a80c340a644fc521731cd5f7093d9aee766d3303dedf8057995fdb"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/01-algebra/notes.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/01-algebra/notes.md",
+      "original_sha256": "637b1ee5e6e760eadbb9be1987bde511768aadcfaeb61b63f86ca2475e4472f2",
+      "source_state": "redirect",
+      "destination_sha256": "637b1ee5e6e760eadbb9be1987bde511768aadcfaeb61b63f86ca2475e4472f2"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/01-algebra/problems.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/01-algebra/problems.md",
+      "original_sha256": "eaab920e1280857512afc3f2d3603ac820cbe71d0e2624b650cc659c0d267bfe",
+      "source_state": "redirect",
+      "destination_sha256": "eaab920e1280857512afc3f2d3603ac820cbe71d0e2624b650cc659c0d267bfe"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/01-algebra/solutions.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/01-algebra/solutions.md",
+      "original_sha256": "28b76f163b85f8d3284147f0112ee3d376c01ff16d7d5d4ba738dc2eae08f0d7",
+      "source_state": "redirect",
+      "destination_sha256": "28b76f163b85f8d3284147f0112ee3d376c01ff16d7d5d4ba738dc2eae08f0d7"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/02-trigonometry/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/02-trigonometry/README.md",
+      "original_sha256": "e21538746f31de81501874734b89767f5d3c5d0aba5d12cb7afa8de75c621dae",
+      "source_state": "redirect",
+      "destination_sha256": "e21538746f31de81501874734b89767f5d3c5d0aba5d12cb7afa8de75c621dae"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/03-functions-graphs/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/03-functions-graphs/README.md",
+      "original_sha256": "d34b8d2e69f969441fb19bb754ee6f5dc7c9ec8916a8bc4f885cea5b3354b8d2",
+      "source_state": "redirect",
+      "destination_sha256": "d34b8d2e69f969441fb19bb754ee6f5dc7c9ec8916a8bc4f885cea5b3354b8d2"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/04-exponentials-logs/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/04-exponentials-logs/README.md",
+      "original_sha256": "dddde406dfbd0a6e889fe6cce4c5c535b309fa1184614ec632e9e755db7be4d3",
+      "source_state": "redirect",
+      "destination_sha256": "dddde406dfbd0a6e889fe6cce4c5c535b309fa1184614ec632e9e755db7be4d3"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1a-precalc-refresh/05-vectors-basics/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/precalculus/05-vectors-basics/README.md",
+      "original_sha256": "0197ac6ceda38d625fe0e14a507eda87a7f4f3e7a4bb8fd5967808bdc985d699",
+      "source_state": "redirect",
+      "destination_sha256": "0197ac6ceda38d625fe0e14a507eda87a7f4f3e7a4bb8fd5967808bdc985d699"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1e-mathematical-proofs/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/proofs-and-Lean/README.md",
+      "original_sha256": "591d07e7e8728c44362bfd95806e8a3d705e518cb6ead37817378c16df051357",
+      "source_state": "redirect",
+      "destination_sha256": "6d7ee6ed6fb153dd76f0ce11e46558f2d959fce6a8cea72272fdab33ba3cd3a2"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1e-mathematical-proofs/lean-guide.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/proofs-and-Lean/lean-guide.md",
+      "original_sha256": "c34443bc6ee2fef3f189e3ddc484e7ef893b803adacadb112052652135b9a450",
+      "source_state": "redirect",
+      "destination_sha256": "c5e44837a74362f38185929841ded380b970fef2e27ad6f5cb888d3aa06cf5b4"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1e-mathematical-proofs/01-statements-direct-proofs/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/01-statements-direct-proofs/earlier-physics-variant/README.md",
+      "original_sha256": "f0598dca66dc4108af4ba962559455275bb285c000aa3b72c8a2f990ccb74434",
+      "source_state": "redirect",
+      "destination_sha256": "0d86ecc72dd424ba6766726b8bea4b7c071138bf84ad65715c2f4b132c964f27"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1e-mathematical-proofs/01-statements-direct-proofs/notes.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/01-statements-direct-proofs/earlier-physics-variant/notes.md",
+      "original_sha256": "29dad3664003c99a942f53833ab62868e58deca3c2dd0eaf28e1b944182a3292",
+      "source_state": "redirect",
+      "destination_sha256": "2f5b4affbf5a95329bd3af91bb0f5c785352b1fe7b878fffefc380bc84cf3bfc"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1e-mathematical-proofs/01-statements-direct-proofs/problems.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/01-statements-direct-proofs/earlier-physics-variant/problems.md",
+      "original_sha256": "90c9ea22936b749bbc9c999480a72f98230f112fb8a5b5a142ca4a9bd5c4befd",
+      "source_state": "redirect",
+      "destination_sha256": "90c9ea22936b749bbc9c999480a72f98230f112fb8a5b5a142ca4a9bd5c4befd"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1e-mathematical-proofs/01-statements-direct-proofs/solutions.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-1-foundations/01-statements-direct-proofs/earlier-physics-variant/solutions.md",
+      "original_sha256": "4c1d69bbc7b378c55384fc843d3165e7891b50e40e346bb20f09e11059de7b33",
+      "source_state": "redirect",
+      "destination_sha256": "4c1d69bbc7b378c55384fc843d3165e7891b50e40e346bb20f09e11059de7b33"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1b-math-2a-calc-1/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-2-calculus-linear-algebra/differential-calculus/README.md",
+      "original_sha256": "2588496f52471205340cb3a55984f330b3080d0c3fed18e922f15d79b60c45cc",
+      "source_state": "redirect",
+      "destination_sha256": "6f7d6214c66ee022863d136a2a9c4bc57a202a2e4ff352cabf956d6639935ab0"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-1-foundations-mechanics/1c-math-2b-calc-2/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-2-calculus-linear-algebra/integral-calculus/README.md",
+      "original_sha256": "4931324132fd54653f3783a392ec5eb22890a3c062489ea880e22eefd02e3261",
+      "source_state": "redirect",
+      "destination_sha256": "dcbbfadf187f47300efa961d8a44739682c4e1f7c23f9f6915c91df3320afe02"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-2-multivar-em-waves/2a-math-2d-multivar-calc-1/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-2-calculus-linear-algebra/multivariable-calculus/README.md",
+      "original_sha256": "2cb97950345563b227dc6b72aba4cfc6c69173d8da3bb9e67988c0e325de4ade",
+      "source_state": "redirect",
+      "destination_sha256": "d1543b03fa3a24e28120aeeecd44db9c0810214bed0a524d4d409baf7b5d870a"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-2-multivar-em-waves/2b-math-2e-multivar-calc-2/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-2-calculus-linear-algebra/vector-calculus/README.md",
+      "original_sha256": "f9e2e34fe8fd6d03b9976249b2757937e88d9f1e85f9c741766580f3b7e95ccc",
+      "source_state": "redirect",
+      "destination_sha256": "4b067ad9c39269f3c5adfd2bb38ab0429be5682983c792bad69b30cfa4eb13c5"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-3-math-methods-modern/3a-math-3a-linear-algebra/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-2-calculus-linear-algebra/linear-algebra/README.md",
+      "original_sha256": "25c6cbe8cb7eb4a1ed69600ba33de6166c8f63f7ceaefe2eb14927e695fa65da",
+      "source_state": "redirect",
+      "destination_sha256": "25c6cbe8cb7eb4a1ed69600ba33de6166c8f63f7ceaefe2eb14927e695fa65da"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-3-math-methods-modern/3b-math-3d-differential-equations/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-3-engineering-applied/differential-equations/README.md",
+      "original_sha256": "d8880986a51c110afbb415eb2121157ad2225aa7467801c95f167b7aada9e503",
+      "source_state": "redirect",
+      "destination_sha256": "e8c2c216fdf856cedc059b68a8f50ef0be4b71813aca97c30b683a26fa73bb8c"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-3-math-methods-modern/3h-probability-statistics/01-probability-spaces/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-4-analysis-probability/probability-statistics/01-probability-spaces/README.md",
+      "original_sha256": "f12513cad046324e1ca1b05f79a48d45617599653c9f920839fcfc7c39f86a93",
+      "source_state": "redirect",
+      "destination_sha256": "e83275cd09bb571be3535c1ba4f49016619c9728afa8a00830fd37510a6a70e1"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-3-math-methods-modern/3h-probability-statistics/01-probability-spaces/notes.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-4-analysis-probability/probability-statistics/01-probability-spaces/notes.md",
+      "original_sha256": "412221eb3977f35089ed076f1c23785a1e03dc2c5cc5fe92a45a19cfc2451567",
+      "source_state": "redirect",
+      "destination_sha256": "233356d5d66461f294bf8896d54a364c10b1c511e307538b044668a8bf5e8637"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-3-math-methods-modern/3h-probability-statistics/01-probability-spaces/problems.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-4-analysis-probability/probability-statistics/01-probability-spaces/problems.md",
+      "original_sha256": "41e7555e9697089093b3513bf1fbf60fac83e8b6bd1e13436478098c09aeb0b0",
+      "source_state": "redirect",
+      "destination_sha256": "41e7555e9697089093b3513bf1fbf60fac83e8b6bd1e13436478098c09aeb0b0"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-3-math-methods-modern/3h-probability-statistics/01-probability-spaces/solutions.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-4-analysis-probability/probability-statistics/01-probability-spaces/solutions.md",
+      "original_sha256": "de08f15aed6a0f6c464a12daa2cdd65008c41a3123001b75a32669fd6ddefd47",
+      "source_state": "redirect",
+      "destination_sha256": "de08f15aed6a0f6c464a12daa2cdd65008c41a3123001b75a32669fd6ddefd47"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-3-math-methods-modern/3h-probability-statistics/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-4-analysis-probability/probability-statistics/README.md",
+      "original_sha256": "bbc026a5e06114a20418944883a07c73315e63f11de4ca2023457b062eb93a06",
+      "source_state": "redirect",
+      "destination_sha256": "94014710da348f98715175d57d35556359b8491156618be7f26ffaf9b6634884"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-3-math-methods-modern/3h-probability-statistics/coursera-foundations/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-4-analysis-probability/probability-statistics/coursera-foundations/README.md",
+      "original_sha256": "fc1b90c8efaf917c8796dc10b62811c8e0f2b97fb6e05321175fca45f5393466",
+      "source_state": "redirect",
+      "destination_sha256": "2414e6b94547be5bf8838ddbd5c787b6d62bdcc0c9aacf222e5bded328fb5d93"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-3-math-methods-modern/3h-probability-statistics/coursera-foundations/learner-work.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-4-analysis-probability/probability-statistics/coursera-foundations/learner-work.md",
+      "original_sha256": "b8211cb73aac56397f862d9b3ad2867cc8aa23787864e3600e970388da801dc8",
+      "source_state": "redirect",
+      "destination_sha256": "7de12dd59ae4db34962b127ff553a359aec7d217f6ed0850a0bcf7d1c1603475"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-5-advanced-specialization/5m-differential-geometry/01-curves-and-curvature/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-6-advanced-connections/differential-geometry/01-curves-and-curvature/README.md",
+      "original_sha256": "06a078cc80c43e209178612893e06561f9857ee3d3eefc450c7d8009b1f46bba",
+      "source_state": "redirect",
+      "destination_sha256": "23cc6f48c58d46f582e8126714be15da5f1460389b438728291b3b9d5381b5f0"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-5-advanced-specialization/5m-differential-geometry/01-curves-and-curvature/notes.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-6-advanced-connections/differential-geometry/01-curves-and-curvature/notes.md",
+      "original_sha256": "4de7013d36b97da564f26da67329f3ce545428b0cd96d18218b1b305364a204d",
+      "source_state": "redirect",
+      "destination_sha256": "4de7013d36b97da564f26da67329f3ce545428b0cd96d18218b1b305364a204d"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-5-advanced-specialization/5m-differential-geometry/01-curves-and-curvature/problems.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-6-advanced-connections/differential-geometry/01-curves-and-curvature/problems.md",
+      "original_sha256": "99f7ccacc3d28ca08aff24cc7ff8ab879b49344205b36a369fedbf60344ebda2",
+      "source_state": "redirect",
+      "destination_sha256": "99f7ccacc3d28ca08aff24cc7ff8ab879b49344205b36a369fedbf60344ebda2"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-5-advanced-specialization/5m-differential-geometry/01-curves-and-curvature/solutions.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-6-advanced-connections/differential-geometry/01-curves-and-curvature/solutions.md",
+      "original_sha256": "f20474c212715a920fb516b7fd1e5b71a61371c458f985ca1512de18c1d9a4bd",
+      "source_state": "redirect",
+      "destination_sha256": "f20474c212715a920fb516b7fd1e5b71a61371c458f985ca1512de18c1d9a4bd"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-5-advanced-specialization/5m-differential-geometry/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-6-advanced-connections/differential-geometry/README.md",
+      "original_sha256": "3a2d5c9e2ef82f6c424d4b213ab6fe5840c1b65b7c96ea99ac2b61eedb9b4731",
+      "source_state": "redirect",
+      "destination_sha256": "3f9beaa80763f179646e13c71fabe814df0338581aa959a030b5b3df73c7c6c7"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-5-advanced-specialization/5h-numerical-analysis/README.md",
+      "destination_repo": "math",
+      "destination": "notes/phase-3-engineering-applied/numerical-analysis/README.md",
+      "original_sha256": "f7f870aeaf47c2f0158d6d244f1a32f3b8931fea68e7306939a47d5ce939b68f",
+      "source_state": "redirect",
+      "destination_sha256": "83129973dcb69a3ec8c7f62208d9316a4fbd2e8448ea65b675ea864e25e393cb"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-01-single-variable-calculus.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-01-single-variable-calculus.md",
+      "original_sha256": "dc1b3ae79c65df6edee866511aa6002cdf66f0544e497be36f5b824e156b181a",
+      "source_state": "redirect",
+      "destination_sha256": "c2a3f7a304f36afc7c9a2f59c22f89f46a05ba699813e5d799e440df4ad1bc79"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-03-differential-equations-spring-2010.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-03-differential-equations-spring-2010.md",
+      "original_sha256": "bf23c163dfa9e99156ce1fcf6141cf5bc81700fca911b07f6ca64111c0234d09",
+      "source_state": "redirect",
+      "destination_sha256": "c3d8c350ed4af3ac0c84704976a6bcedb1446f7c63be176cd61245703215246b"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-06-linear-algebra-sources.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-06-linear-algebra-sources.md",
+      "original_sha256": "36d221cd629834b0f2a3d6db4b073dac3d50314a534c2af2d3c5ef843845e243",
+      "source_state": "redirect",
+      "destination_sha256": "36d221cd629834b0f2a3d6db4b073dac3d50314a534c2af2d3c5ef843845e243"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-06-linear-algebra.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-06-linear-algebra.md",
+      "original_sha256": "cf22d5621346672c99cb6082ff93125ffba293582d3b27b4363797ff22e0ccda",
+      "source_state": "redirect",
+      "destination_sha256": "017c3af3cfa12626ee72d92257337799c163d124776aa0a47faccfaac9d8dbb5"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-065-matrix-methods-spring-2018.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-065-matrix-methods-spring-2018.md",
+      "original_sha256": "e56377947d1ed9c1b363948412ba58bc74694e07fabba1b7ce6c5423e5e0142d",
+      "source_state": "redirect",
+      "destination_sha256": "8fe66d581338f2d779d889d99a8e75a228a68d4fbc9accb663048303280bb137"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-085-computational-science-and-engineering-i.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-085-computational-science-and-engineering-i.md",
+      "original_sha256": "7713b389dbcd8fcbc84828ecee2deb68603e0ab6f87a428e8674f5016836f970",
+      "source_state": "redirect",
+      "destination_sha256": "72e88b6702ad8962e56e75e5af3524001468edbd61156d6c6ab44c6fb8e925cc"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-175-theory-of-probability-spring-2014.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-175-theory-of-probability-spring-2014.md",
+      "original_sha256": "54296a5108dd69e92a5b8679f6109774d0f01bc89caf99c8af7c8550f711a796",
+      "source_state": "redirect",
+      "destination_sha256": "08f5b2803ff181d5d7b1e3650203a2215a8190c09e81b67b79f64298a4c39b8c"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-303-linear-pdes-fall-2014.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-303-linear-pdes-fall-2014.md",
+      "original_sha256": "f3ec5712fda6fe1b0ac5afb146bdf2184d7dbeeb3b933799a9169929531ee1c6",
+      "source_state": "redirect",
+      "destination_sha256": "2fc9dccb8acc14302fb177a225f024cdde561702a0fd3624d204d643b2aa2b1f"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-303-linear-pdes-sources.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-303-linear-pdes-sources.md",
+      "original_sha256": "d8c3001d26c2e66e61237fd231f6fe7ee36914cad8060cfba255c6abfd20c14b",
+      "source_state": "redirect",
+      "destination_sha256": "d8c3001d26c2e66e61237fd231f6fe7ee36914cad8060cfba255c6abfd20c14b"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-445-stochastic-processes-spring-2015.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-445-stochastic-processes-spring-2015.md",
+      "original_sha256": "527774b6cbcd1e119a115a6ace753017e1c27b41f1bcb65182b8985ef0732435",
+      "source_state": "redirect",
+      "destination_sha256": "b21bf50a0105d5e02380146d43a1020c19ebc27e1df623f3edd6d4fdba7efd83"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-950-differential-geometry-fall-2008.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-950-differential-geometry-fall-2008.md",
+      "original_sha256": "93f61e0d9491e93a7ea090170d8ef7605a1b52e7149fd7db261ae51cfedd78c1",
+      "source_state": "redirect",
+      "destination_sha256": "0edefdb9bed304c1ecf0ae1acd890abbbf08be518118271edfa95eb38a6c9ac8"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/mit-18-965-geometry-of-manifolds-fall-2004.md",
+      "destination_repo": "math",
+      "destination": "external-courses/mit-18-965-geometry-of-manifolds-fall-2004.md",
+      "original_sha256": "8d8cf36e1c850259d16d1442cdc2b975a7b2533280a92a2688f8d13cddcb0a89",
+      "source_state": "redirect",
+      "destination_sha256": "b73ba05c094baadae07daa5f2a02245dd49b19aaabadb728afb2b34bf4b3ec05"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/cu-boulder-foundations-probability-statistics.md",
+      "destination_repo": "math",
+      "destination": "external-courses/cu-boulder-foundations-probability-statistics.md",
+      "original_sha256": "0bacbca15d76ef30d7d5b0ccc362092bd8a623f0e6f4eeed92dcd2e905dd9d83",
+      "source_state": "redirect",
+      "destination_sha256": "80b9681e84f6f9fbe9e9bcc168a973cfebbb6b45aa0cf8bce569ac5b1b5ceda1"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-11-30-book-naive-probability.png",
+      "destination_repo": "math",
+      "destination": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-11-30-book-naive-probability.png",
+      "original_sha256": "03cc665de8ee602c770e38587a6c9735cf330855ee6cbfd0b05d49e87d81540e",
+      "source_state": "relocated-asset",
+      "destination_sha256": "03cc665de8ee602c770e38587a6c9735cf330855ee6cbfd0b05d49e87d81540e"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-11-30-course-resources.png",
+      "destination_repo": "math",
+      "destination": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-11-30-course-resources.png",
+      "original_sha256": "532f8e210823f5159f7b3245a1c821eea5f31a9e776db442810feb686d33b83b",
+      "source_state": "relocated-asset",
+      "destination_sha256": "532f8e210823f5159f7b3245a1c821eea5f31a9e776db442810feb686d33b83b"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-11-30-intro-probability-video.png",
+      "destination_repo": "math",
+      "destination": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-11-30-intro-probability-video.png",
+      "original_sha256": "4aa76c8102b6462711ec492b1c4b16fb9f51c619f4495842a6f6630ac9fe93cc",
+      "source_state": "relocated-asset",
+      "destination_sha256": "4aa76c8102b6462711ec492b1c4b16fb9f51c619f4495842a6f6630ac9fe93cc"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-12-01-axioms-video.png",
+      "destination_repo": "math",
+      "destination": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-12-01-axioms-video.png",
+      "original_sha256": "657eb89fc83f84e57a7a398a3309f200cdc892da7aceaa372109d331406bf6ac",
+      "source_state": "relocated-asset",
+      "destination_sha256": "657eb89fc83f84e57a7a398a3309f200cdc892da7aceaa372109d331406bf6ac"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-12-01-book-multiplication-rule.png",
+      "destination_repo": "math",
+      "destination": "external-courses/evidence/cu-boulder-foundations-probability-statistics/2026-12-01-book-multiplication-rule.png",
+      "original_sha256": "2c6ee30da06fbccbdd91dc91c3b2c682947496cf6eb43bd81ef84067d74a5cd9",
+      "source_state": "relocated-asset",
+      "destination_sha256": "2c6ee30da06fbccbdd91dc91c3b2c682947496cf6eb43bd81ef84067d74a5cd9"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/evidence/cu-boulder-foundations-probability-statistics/manifest.json",
+      "destination_repo": "math",
+      "destination": "external-courses/evidence/cu-boulder-foundations-probability-statistics/manifest.json",
+      "original_sha256": "5296d1d3b3cd888d103d19ab9ba1a6d0196ceda701e6519d2cf9321424599a2a",
+      "source_state": "relocated-asset",
+      "destination_sha256": "5296d1d3b3cd888d103d19ab9ba1a6d0196ceda701e6519d2cf9321424599a2a"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/learner-work/mit-18-03-differential-equations.md",
+      "destination_repo": "math",
+      "destination": "external-courses/learner-work/mit-18-03-differential-equations.md",
+      "original_sha256": "25bfcbefc75f2f9ef832eabd2adf2337be88d253a6f0c540f15d9a52b26b971a",
+      "source_state": "redirect",
+      "destination_sha256": "c9afe84b8bbf50c91eedac86bca496f5833055f0ea236edf0033945002967b2d"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/learner-work/mit-18-03/2026-10-31-derivative-meaning.png",
+      "destination_repo": "math",
+      "destination": "external-courses/learner-work/mit-18-03/2026-10-31-derivative-meaning.png",
+      "original_sha256": "ba579c51245c3f54e794ad4d2624bdbefb285bd198c07bcc159891d660e43931",
+      "source_state": "relocated-asset",
+      "destination_sha256": "ba579c51245c3f54e794ad4d2624bdbefb285bd198c07bcc159891d660e43931"
+    },
+    {
+      "source_repo": "physics",
+      "source": "external-courses/learner-work/mit-18-06-linear-algebra.md",
+      "destination_repo": "math",
+      "destination": "external-courses/learner-work/mit-18-06-linear-algebra.md",
+      "original_sha256": "02563a993f9a7177f560ccb9f24b183107882d1a9c78e14bd37f9949bf43daae",
+      "source_state": "redirect",
+      "destination_sha256": "9b45d99fb8f980bc46d3c5203215f8e1be5ca6e6f721fcbe6464f764ca48f905"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-6-quantum-computing/6a-quantum-information-theory/README.md",
+      "destination_repo": "quantum",
+      "destination": "notes/03-quantum-engineering/physics-overlay/6a-quantum-information-theory/README.md",
+      "original_sha256": "d1431218f4ebae7c16f4fb54c22eb9886ad282df326155b7d2f5d57ee3b9d137",
+      "source_state": "redirect",
+      "destination_sha256": "d1431218f4ebae7c16f4fb54c22eb9886ad282df326155b7d2f5d57ee3b9d137"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-6-quantum-computing/6b-quantum-algorithms/README.md",
+      "destination_repo": "quantum",
+      "destination": "notes/03-quantum-engineering/physics-overlay/6b-quantum-algorithms/README.md",
+      "original_sha256": "a5e24248c345156d0ff736eb8abe560cecb29d748cc1525b0335b421b5ff14b8",
+      "source_state": "redirect",
+      "destination_sha256": "f25678b7a0b161d05151de81ce24d060fcb1b945b7d600634d5458683623e0a8"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-6-quantum-computing/6c-quantum-hardware-platforms/README.md",
+      "destination_repo": "quantum",
+      "destination": "notes/03-quantum-engineering/physics-overlay/6c-quantum-hardware-platforms/README.md",
+      "original_sha256": "ee4bb31c5b0af1291975d11eb472c743d52a5c1a4092dc19283c875fa4806c9a",
+      "source_state": "redirect",
+      "destination_sha256": "6f3cf8c86cbe05d741fead584dc2ed2f885851b8d4535705ecb7df932d16f0ee"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-6-quantum-computing/6d-research-projects/README.md",
+      "destination_repo": "quantum",
+      "destination": "notes/03-quantum-engineering/physics-overlay/6d-research-projects/README.md",
+      "original_sha256": "c89ace3a122c489a620277ff0227c85fa8f86be119035e77b938a6b039455a7f",
+      "source_state": "redirect",
+      "destination_sha256": "598be861e53ac4c0389a3357fbc75effe80be2b98c3997931386859751ee5cad"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/phase-6-quantum-computing/README.md",
+      "destination_repo": "quantum",
+      "destination": "notes/03-quantum-engineering/physics-overlay/README.md",
+      "original_sha256": "22146c579e68e640377a77e823726b253ae2ac863b5f6008c13046b9cb60996c",
+      "source_state": "redirect",
+      "destination_sha256": "fd68fb8ea89d7f37c0d12686f1fd31f3a75340b1afb3018336ac1003ca9e4913"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/passive-quantum-state-transfer/README.md",
+      "destination_repo": "quantum",
+      "destination": "specialties/photonics/passive-quantum-state-transfer/README.md",
+      "original_sha256": "69d90804e8ec8548f077b460553a68e8aa27f04a628669551af9602df1f27da2",
+      "source_state": "redirect",
+      "destination_sha256": "6d8671598b3cfd2fa34b688e11711e98b2d5a71da1cc2188f357b025aa7184a0"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/passive-quantum-state-transfer/learner-work.md",
+      "destination_repo": "quantum",
+      "destination": "specialties/photonics/passive-quantum-state-transfer/learner-work.md",
+      "original_sha256": "b33b05d69696c85b2a26336a4e7a498df58d4748acbaa152a5d5d421f78bfc76",
+      "source_state": "redirect",
+      "destination_sha256": "379e3aa745945b7e35893f4b155ea9d4b92ced0c2af07ccd550e7f3fd54e504d"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/passive-quantum-state-transfer/sources.md",
+      "destination_repo": "quantum",
+      "destination": "specialties/photonics/passive-quantum-state-transfer/sources.md",
+      "original_sha256": "17ce074fb2b9caa8fd7bc32eafec5f4b6c05f118b46aec5e45b285b936fb7a2c",
+      "source_state": "redirect",
+      "destination_sha256": "17ce074fb2b9caa8fd7bc32eafec5f4b6c05f118b46aec5e45b285b936fb7a2c"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/01-lab-safety-readiness/README.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/01-lab-safety-readiness/README.md",
+      "original_sha256": "cab6cf73d6b55133b0711915db0ba28a4ef1fae96501a4934b19ffd3899f72a5",
+      "source_state": "redirect",
+      "destination_sha256": "cab6cf73d6b55133b0711915db0ba28a4ef1fae96501a4934b19ffd3899f72a5"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/01-lab-safety-readiness/notes.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/01-lab-safety-readiness/notes.md",
+      "original_sha256": "16d904c14f8936d7b873af78409e98d5b626952b7b80079a17465444c535acbc",
+      "source_state": "redirect",
+      "destination_sha256": "16d904c14f8936d7b873af78409e98d5b626952b7b80079a17465444c535acbc"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/01-lab-safety-readiness/problems.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/01-lab-safety-readiness/problems.md",
+      "original_sha256": "04e37fa777dfe316700c2329d3016170a49e9e4674f8836723fe788d81e953ae",
+      "source_state": "redirect",
+      "destination_sha256": "04e37fa777dfe316700c2329d3016170a49e9e4674f8836723fe788d81e953ae"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/01-lab-safety-readiness/solutions.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/01-lab-safety-readiness/solutions.md",
+      "original_sha256": "216fc3aa7e55efda562eb283507a0c9df09f98061b9d41662e9531ad8184c369",
+      "source_state": "redirect",
+      "destination_sha256": "216fc3aa7e55efda562eb283507a0c9df09f98061b9d41662e9531ad8184c369"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/01-lab-safety-readiness/visual-guide.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/01-lab-safety-readiness/visual-guide.md",
+      "original_sha256": "6a4b3b0190a2b72f8de0ef98fb9fef202a7906f76fbc7a627e4e9a60cc9b85ce",
+      "source_state": "redirect",
+      "destination_sha256": "6a4b3b0190a2b72f8de0ef98fb9fef202a7906f76fbc7a627e4e9a60cc9b85ce"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/README.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/README.md",
+      "original_sha256": "378294488a0504bbd1915d0abe93a9fb17ac470fb12e69e30c977784282e8f5c",
+      "source_state": "redirect",
+      "destination_sha256": "0441ec9824f73a6008b85caff7c4a963bb9f7127e699eb607514bd9efd67be6a"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/common-core.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/common-core.md",
+      "original_sha256": "9827461b17387352c61a97b2cbbdf16cc66b4fb1cda2ff982392a5b8f18afdbf",
+      "source_state": "redirect",
+      "destination_sha256": "26ac8bc824caa6f03db63b820d944f6a3037a5c340cfd64d935ff67d9ba46cd9"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/computing.md",
+      "destination_repo": "quantum",
+      "destination": "specialties/photonics/optical-deutsch/README.md",
+      "original_sha256": "a25ce6ea56e28f91221510ec9cebc247d886abbf5016a99edff585bbdc9ef88c",
+      "source_state": "redirect",
+      "destination_sha256": "b3c68be8789e835481ba86b238cc6baedeb0b73d921044738b1f00db1740078b"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/experiments-base.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/experiments-base.md",
+      "original_sha256": "ac13987ec9575fda0c81221b94843b4d8cfe7f4cca1421092922d89b9fb7c461",
+      "source_state": "redirect",
+      "destination_sha256": "ac13987ec9575fda0c81221b94843b4d8cfe7f4cca1421092922d89b9fb7c461"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/experiments-entanglement.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/experiments-entanglement.md",
+      "original_sha256": "6ad31824ace3cf8599ef2517d159aea7530c8c6a59c7af1df061ba0dc88233bf",
+      "source_state": "redirect",
+      "destination_sha256": "6ad31824ace3cf8599ef2517d159aea7530c8c6a59c7af1df061ba0dc88233bf"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/extensions.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/extensions.md",
+      "original_sha256": "4615a12b30e4640a7670242ac75edfc3899f4b5196ebe22981676e6933ddc40b",
+      "source_state": "redirect",
+      "destination_sha256": "3f0a7f92b4e6a76b1677c82f46bd9e3424a45880cdc9856aeb3b83e9769a1840"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/figures/actual-kit-overview.png",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/figures/actual-kit-overview.png",
+      "original_sha256": "50131cda75da95efffc9e69d7b1ab36f80c89c2f06aa5bbbc8a9686b78aeef5f",
+      "source_state": "relocated-asset",
+      "destination_sha256": "50131cda75da95efffc9e69d7b1ab36f80c89c2f06aa5bbbc8a9686b78aeef5f"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/figures/component-photo-guide.png",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/figures/component-photo-guide.png",
+      "original_sha256": "c9dffdb609e0a3f03a2b19f859c9ebf7c78a307508b5af3ec3bdd6124a7d04e9",
+      "source_state": "relocated-asset",
+      "destination_sha256": "c9dffdb609e0a3f03a2b19f859c9ebf7c78a307508b5af3ec3bdd6124a7d04e9"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/figures/extract_component_visuals.py",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/figures/extract_component_visuals.py",
+      "original_sha256": "290b124bdae03ccc01535fdc5e75f0f74b6b83d4b17a8d0b5b5e7a99feb75dee",
+      "source_state": "relocated-asset",
+      "destination_sha256": "290b124bdae03ccc01535fdc5e75f0f74b6b83d4b17a8d0b5b5e7a99feb75dee"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/figures/manufacturer-table-layout.png",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/figures/manufacturer-table-layout.png",
+      "original_sha256": "c909dbc451d2f5fd705385b6375c866498c81e15daed271cff7db85b1da9b8a9",
+      "source_state": "relocated-asset",
+      "destination_sha256": "c909dbc451d2f5fd705385b6375c866498c81e15daed271cff7db85b1da9b8a9"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/figures/source-manifest.json",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/figures/source-manifest.json",
+      "original_sha256": "61587b9298f8928e923083f118aee2057fe93f96586d38a380743398556d2dd2",
+      "source_state": "relocated-asset",
+      "destination_sha256": "61587b9298f8928e923083f118aee2057fe93f96586d38a380743398556d2dd2"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/lab-record-template.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/lab-record-template.md",
+      "original_sha256": "d515a7c22a7b05179dfd09d9f8a1ed2388a1a3dd5876961c5253d7352caab5f0",
+      "source_state": "redirect",
+      "destination_sha256": "d515a7c22a7b05179dfd09d9f8a1ed2388a1a3dd5876961c5253d7352caab5f0"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/learner-work.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/learner-work.md",
+      "original_sha256": "f0067446c537074c6e09f0a9ba8d20cb49a54f3e00c01ca0e911b0a052595e67",
+      "source_state": "redirect",
+      "destination_sha256": "f0067446c537074c6e09f0a9ba8d20cb49a54f3e00c01ca0e911b0a052595e67"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/safety-and-lab.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/safety-and-lab.md",
+      "original_sha256": "1bb53ed36228444f105394b70cd0c87167a68034fdda67cc0ecfee22ad3fb087",
+      "source_state": "redirect",
+      "destination_sha256": "81d8a137d32c4c60c2295c434760b81ca7f31fa4dc88d74126463439df96d090"
+    },
+    {
+      "source_repo": "physics",
+      "source": "notes/optical-engineering/quantum-optics-kit/sources.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/kit-reference/sources.md",
+      "original_sha256": "03e7146270e0bd49a1caa98a67f9d02b9574615994757fa995fe7c257d2a9d8a",
+      "source_state": "redirect",
+      "destination_sha256": "2f11036f1c904f605e4c7f6314a2168fe4211b8fa9952103da7c4ed9981934ca"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/EXPERIMENT.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/EXPERIMENT.md",
+      "original_sha256": "ac18f3b7957a0ba73add72432e67964d2d384647fbbfb68243984656cc2f562b",
+      "source_state": "redirect",
+      "destination_sha256": "c7ce1b5ed964b05b4f11d2212cff4d93bbd6e71a9213edaaf77d9d6b87906a40"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/PROJECT_PLAN.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/PROJECT_PLAN.md",
+      "original_sha256": "bb2eeec4d2239fa25db8fa98210bb9ac53377514d291c4649f8c65ce54532e1e",
+      "source_state": "redirect",
+      "destination_sha256": "54f0fb012bab0319099c4ffdf81a879999b104cbb5c90dd934f0132e14ce71d8"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/README.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/README.md",
+      "original_sha256": "d3884f85c8aaca3b9ceb6c55bbc7935f2e5326c69a3c0c0f83bb6a71d65e04c1",
+      "source_state": "redirect",
+      "destination_sha256": "efc9fcbd3c6cf2799e93035860ee1634b03ad068b2e4a2457bb350627cf50b33"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/REPORT.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/REPORT.md",
+      "original_sha256": "eb59079761733094402e01f9249ad2e61943afe3f41d629251e9a665c2fdc6e8",
+      "source_state": "redirect",
+      "destination_sha256": "eb59079761733094402e01f9249ad2e61943afe3f41d629251e9a665c2fdc6e8"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/data-model-card.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/data-model-card.md",
+      "original_sha256": "5fccde7823d531cf038627b907c05365ad24176a4acf3f71312db3b5a31144b7",
+      "source_state": "redirect",
+      "destination_sha256": "5fccde7823d531cf038627b907c05365ad24176a4acf3f71312db3b5a31144b7"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/docs/calibration_protocol.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/docs/calibration_protocol.md",
+      "original_sha256": "fada161ac6702c19aeca10ea7ecc1d56873b179ae2a04fae79c7fc121a7d38e4",
+      "source_state": "redirect",
+      "destination_sha256": "fada161ac6702c19aeca10ea7ecc1d56873b179ae2a04fae79c7fc121a7d38e4"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/docs/commercial_validation.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/docs/commercial_validation.md",
+      "original_sha256": "5487bdad8abd7d25e4793a6e8debad1c173f04a22d4e6afa83e162b603a4bd72",
+      "source_state": "redirect",
+      "destination_sha256": "0975909be4b717d06a6c7d6555c84d5b17b39ae22b79f0a1f3eeee08d53fa1c6"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/docs/expense_ledger.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/docs/expense_ledger.md",
+      "original_sha256": "7cf05a1ab38253cbd73d2d9a9deb1bdebbffc4e54ee1f33ed8efca8147352ae0",
+      "source_state": "redirect",
+      "destination_sha256": "7cf05a1ab38253cbd73d2d9a9deb1bdebbffc4e54ee1f33ed8efca8147352ae0"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/docs/laboratory_notebook.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/docs/laboratory_notebook.md",
+      "original_sha256": "359c23bbc5ecd58ac1180c69d726fde6e0f3f3bf960267298b31597b690b5d85",
+      "source_state": "redirect",
+      "destination_sha256": "359c23bbc5ecd58ac1180c69d726fde6e0f3f3bf960267298b31597b690b5d85"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/docs/measurement_requirements.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/docs/measurement_requirements.md",
+      "original_sha256": "e7f0cfaf45230e3aadc085b737194b085674aa55a3b26923c4e1cc74d85768d2",
+      "source_state": "redirect",
+      "destination_sha256": "cedbd978360bfac707b9bd0281f7c2dc63cb2824c84f37b6eff66792c65aeae8"
+    },
+    {
+      "source_repo": "physics",
+      "source": "projects/optical-materials-analyzer/docs/software_design.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/docs/software_design.md",
+      "original_sha256": "f753f7e9ba8c4fe9aaf33b2474a98ed71072a748457a249c4cb9c33afeb5363c",
+      "source_state": "redirect",
+      "destination_sha256": "dc6dcf5e0a988933efc9ea1adef0d9cfb5e1bc79ab886866fa34c4112f3f73bb"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/EXPERIMENTS.md",
+      "destination_repo": "experiments",
+      "destination": "docs/OPTICAL_MATERIALS_RND.md",
+      "original_sha256": "f0aab8c2db7e20624153a5f36c6a7d0da660a629e97d763eb47c090ecdb6a85c",
+      "source_state": "redirect",
+      "destination_sha256": "26926b42f57bb30d5a9a0150aa5777e1b8297aaff5e8de42fccfa7441ca05ab1"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-photonics-advice/README.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-photonics-advice/README.md",
+      "original_sha256": "f034a0335f44dcd95df68b02746230db36415e05ef1255c297ad9886fa8b75c6",
+      "source_state": "redirect",
+      "destination_sha256": "f25ba111070603737e534356c8faf79e8fdcdb122164212dbbc5b8a45bbacd6f"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-photonics-advice/advice-original.txt",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-photonics-advice/advice-original.txt",
+      "original_sha256": "dcf29d66472bf9405f14450b4b1bbfb13894f51417627b8fcef9877bdd9a7437",
+      "source_state": "relocated-asset",
+      "destination_sha256": "dcf29d66472bf9405f14450b4b1bbfb13894f51417627b8fcef9877bdd9a7437"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-photonics-advice/image-01.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-photonics-advice/image-01.png",
+      "original_sha256": "0cfb72f40f9d21eee57fef1c793b12335da18c776fbb6039828a43b028cf89c4",
+      "source_state": "relocated-asset",
+      "destination_sha256": "0cfb72f40f9d21eee57fef1c793b12335da18c776fbb6039828a43b028cf89c4"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-photonics-advice/image-02.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-photonics-advice/image-02.png",
+      "original_sha256": "4dd3ebb4ce21084e35f56e495518a539ed7a10882ae21f160c9abda01b1f8333",
+      "source_state": "relocated-asset",
+      "destination_sha256": "4dd3ebb4ce21084e35f56e495518a539ed7a10882ae21f160c9abda01b1f8333"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-photonics-advice/image-03.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-photonics-advice/image-03.png",
+      "original_sha256": "525c3b31d63ea773361051b84e7d869ae3a305112e7299accecedf385286392a",
+      "source_state": "relocated-asset",
+      "destination_sha256": "525c3b31d63ea773361051b84e7d869ae3a305112e7299accecedf385286392a"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-photonics-advice/image-04.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-photonics-advice/image-04.png",
+      "original_sha256": "9025db1d42f95ef096b6349d8c4af8965706a8c1460d327384a2537a82c36c3c",
+      "source_state": "relocated-asset",
+      "destination_sha256": "9025db1d42f95ef096b6349d8c4af8965706a8c1460d327384a2537a82c36c3c"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-photonics-advice/image-05.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-photonics-advice/image-05.png",
+      "original_sha256": "49944c4e344a5d8935a706ff0a109048342821a3bf0dcab83e4a005db5d0af8c",
+      "source_state": "relocated-asset",
+      "destination_sha256": "49944c4e344a5d8935a706ff0a109048342821a3bf0dcab83e4a005db5d0af8c"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-photonics-advice/manifest.json",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-photonics-advice/manifest.json",
+      "original_sha256": "c0b63235b49ecebee13715b8c1978915dd6230681c6eb908848e90953298ac80",
+      "source_state": "relocated-asset",
+      "destination_sha256": "c0b63235b49ecebee13715b8c1978915dd6230681c6eb908848e90953298ac80"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/README.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/README.md",
+      "original_sha256": "81fdac69f42a557d9b78a0b1cd667ea7470a01511998021a36a66ebbe02e3661",
+      "source_state": "redirect",
+      "destination_sha256": "ebeb0eea988a39b715f868cfd0f4bb3a039b5524965b9a079e5647eb555a2da2"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/image-01.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/image-01.png",
+      "original_sha256": "6e27f99ea62d66ca79f2c3355cf79b54581bffa157a04d39a7ab1df671da2d32",
+      "source_state": "relocated-asset",
+      "destination_sha256": "6e27f99ea62d66ca79f2c3355cf79b54581bffa157a04d39a7ab1df671da2d32"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/image-02.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/image-02.png",
+      "original_sha256": "06e520c75e13d034047ce16d30323e9820f0651aba654a3d9d4bd0625a454991",
+      "source_state": "relocated-asset",
+      "destination_sha256": "06e520c75e13d034047ce16d30323e9820f0651aba654a3d9d4bd0625a454991"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/image-03.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/image-03.png",
+      "original_sha256": "3867c5a186143386a6538df5dac7eb4d840375681275c78b75dfafcaab700609",
+      "source_state": "relocated-asset",
+      "destination_sha256": "3867c5a186143386a6538df5dac7eb4d840375681275c78b75dfafcaab700609"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/image-04.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/image-04.png",
+      "original_sha256": "b83a3e552123a72c9620e76f73e2e82d9147f3f89c9ff714b6dec2ba719a6153",
+      "source_state": "relocated-asset",
+      "destination_sha256": "b83a3e552123a72c9620e76f73e2e82d9147f3f89c9ff714b6dec2ba719a6153"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/image-05.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/image-05.png",
+      "original_sha256": "b96c2c678bdb0618a224438ad1f9fd16e99259036728f7c9940c2a2fa374cba3",
+      "source_state": "relocated-asset",
+      "destination_sha256": "b96c2c678bdb0618a224438ad1f9fd16e99259036728f7c9940c2a2fa374cba3"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/image-06.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/image-06.png",
+      "original_sha256": "27db66f6f9dd3ebcf393a1f5e05e42389a73f87e3e72d263cc96bd4d2acdad19",
+      "source_state": "relocated-asset",
+      "destination_sha256": "27db66f6f9dd3ebcf393a1f5e05e42389a73f87e3e72d263cc96bd4d2acdad19"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/manifest.json",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/manifest.json",
+      "original_sha256": "767e0976314dad4b46ebb42a2d751ec17eb7bc103384880497ae677c2f586286",
+      "source_state": "relocated-asset",
+      "destination_sha256": "767e0976314dad4b46ebb42a2d751ec17eb7bc103384880497ae677c2f586286"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/plan-original.txt",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/plan-original.txt",
+      "original_sha256": "065a2194ecb6b157c9598131deddc30cf73316c61ad78fe9c3a7c6d14b3050b3",
+      "source_state": "relocated-asset",
+      "destination_sha256": "065a2194ecb6b157c9598131deddc30cf73316c61ad78fe9c3a7c6d14b3050b3"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/supplied-interface.py",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/supplied-interface.py",
+      "original_sha256": "d827b1df61852bfcf81ce5d2ab5f99aad5386c915238ea47632b9a676b969799",
+      "source_state": "relocated-asset",
+      "destination_sha256": "d827b1df61852bfcf81ce5d2ab5f99aad5386c915238ea47632b9a676b969799"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-plan/supplied-tree.txt",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-plan/supplied-tree.txt",
+      "original_sha256": "c8a0f02a18a8812e2630cb485757a307901bdcdd8d72b4697eed1f9657471afc",
+      "source_state": "relocated-asset",
+      "destination_sha256": "c8a0f02a18a8812e2630cb485757a307901bdcdd8d72b4697eed1f9657471afc"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-continuation/README.md",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-continuation/README.md",
+      "original_sha256": "e1fdf88a8852f1cfa7a46745ca7e5aba2636d5856f35e4b2dc99a9e1ce5f802b",
+      "source_state": "redirect",
+      "destination_sha256": "1292c52748f3db4bda52ba16817629243a37d9e450d015df08c10156b1d1110e"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-continuation/continuation-original.txt",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-continuation/continuation-original.txt",
+      "original_sha256": "ecf65a2da2c07e2d8f5f697d14faf8e6d9e71aea3554d5433fd5b97e1ab6d934",
+      "source_state": "relocated-asset",
+      "destination_sha256": "ecf65a2da2c07e2d8f5f697d14faf8e6d9e71aea3554d5433fd5b97e1ab6d934"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-continuation/image-01.png",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-continuation/image-01.png",
+      "original_sha256": "c37723b185473c2b8e526f560329207b09ffb9f8e184b1fd7a149e043f085562",
+      "source_state": "relocated-asset",
+      "destination_sha256": "c37723b185473c2b8e526f560329207b09ffb9f8e184b1fd7a149e043f085562"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-19-project-001-continuation/manifest.json",
+      "destination_repo": "experiments",
+      "destination": "experiments/008-optical-materials-analyzer/sources/2026-10-19-project-001-continuation/manifest.json",
+      "original_sha256": "b294cf85348dec9a82a7a733c3b9d00ded767000f88c235a4db975b7484f20ce",
+      "source_state": "relocated-asset",
+      "destination_sha256": "b294cf85348dec9a82a7a733c3b9d00ded767000f88c235a4db975b7484f20ce"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-27-thorlabs-quantum-optics/README.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/sources/2026-10-27-thorlabs-quantum-optics/README.md",
+      "original_sha256": "b2045b729b14b46a765ec0cb8f33abf6063302ab4602f421550da591e4bcb73f",
+      "source_state": "redirect",
+      "destination_sha256": "b7c6148e2429e700bfe4e8cc68bde7828ce5b9b990c7842923cd58e8d27be687"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-27-thorlabs-quantum-optics/manifest.json",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/sources/2026-10-27-thorlabs-quantum-optics/manifest.json",
+      "original_sha256": "71301db71bef3c5e7cd55383fb7eb1dc386b9296e94b42d36605be10fb6d8c61",
+      "source_state": "relocated-asset",
+      "destination_sha256": "71301db71bef3c5e7cd55383fb7eb1dc386b9296e94b42d36605be10fb6d8c61"
+    },
+    {
+      "source_repo": "physics",
+      "source": "docs/sources/2026-10-27-thorlabs-quantum-optics/supplied-request.md",
+      "destination_repo": "experiments",
+      "destination": "programs/quantum-optics/sources/2026-10-27-thorlabs-quantum-optics/supplied-request.md",
+      "original_sha256": "1f198410db04df476bbf218993c7029e295c7002dd734f935db3aa6d3b5688f2",
+      "source_state": "redirect",
+      "destination_sha256": "1f198410db04df476bbf218993c7029e295c7002dd734f935db3aa6d3b5688f2"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-ocw/theory-of-numbers.md",
+      "destination_repo": "math",
+      "destination": "external-courses/quantum-origin-theory-of-numbers.md",
+      "original_sha256": "fb1d746580ba8810a01300114791d339bd8a5409edf4c9726b71d1d186619a40",
+      "source_state": "redirect",
+      "destination_sha256": "ae3e8711f7a771cd4d0e0b35311457a75d633f99a5c513c1e9d5f9d06c242ba2"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-ocw/network-science.md",
+      "destination_repo": "math",
+      "destination": "external-courses/quantum-origin-network-science.md",
+      "original_sha256": "367ae5bdd7cfcc2e7d3fc111628a9df8757fafc04467d635acf8b6899cf84ac9",
+      "source_state": "redirect",
+      "destination_sha256": "3139e0f463936eaf40d66df96a0fc940153a03c142fc6ca279ff3f3c90c68ff4"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-ocw/game-theory.md",
+      "destination_repo": "math",
+      "destination": "external-courses/quantum-origin-game-theory.md",
+      "original_sha256": "7e85f4630e318fe9d9756f769dc757a2a20bf6629b938008015aff4a6b2e8930",
+      "source_state": "redirect",
+      "destination_sha256": "2d78d98937cc44ae3267ed91ac95c7b6353826e92cc6e406fd29c22d96648319"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-ocw/quantum-theory-i.md",
+      "destination_repo": "physics",
+      "destination": "notes/graduate-quantum-materials/mit-8-321-quantum-theory-i.md",
+      "original_sha256": "85f4d60f2c778a133043fb7dd475a3c961ff3194cb6f8711f573d2a023484010",
+      "source_state": "redirect",
+      "destination_sha256": "4618ff4cb682b30ec7b7ad08c5be6e34f5b0328f3d7577ab55a4d01e72ff6ec3"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "providers/semiconductor-physics/CHECKS.md",
+      "destination_repo": "physics",
+      "destination": "external-courses/semiconductor-physics/CHECKS.md",
+      "original_sha256": "39c1cefba3ea6388e906a8dda746ec2910a23178f4131adbc9bad55a727b0d3e",
+      "source_state": "redirect",
+      "destination_sha256": "39c1cefba3ea6388e906a8dda746ec2910a23178f4131adbc9bad55a727b0d3e"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "providers/semiconductor-physics/README.md",
+      "destination_repo": "physics",
+      "destination": "external-courses/semiconductor-physics/README.md",
+      "original_sha256": "9cfbdca9dd0b47de45fbdbe2bc07bc60dd646e0d3146dfdda267e5d5ded3f8e4",
+      "source_state": "redirect",
+      "destination_sha256": "d4c75ca9662e67cdc207f45abbccdabb49835385d1dccf16a8dad8c41bc9c18c"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-semiconductor-manufacturing/01-pic-process-monitoring/README.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/mit-manufacturing/01-pic-process-monitoring/README.md",
+      "original_sha256": "c5ba05b9b2dfaa7dd9c3ac818688e9c5d2a868586300e5867f2be1815e9a4000",
+      "source_state": "redirect",
+      "destination_sha256": "6235341812d623d85e37c2a4492718c1be6527d6cd6cc445288a8cd3434e0a72"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-semiconductor-manufacturing/01-pic-process-monitoring/notes.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/mit-manufacturing/01-pic-process-monitoring/notes.md",
+      "original_sha256": "a03f6e6e68ad58a009633a735e83c4f2772602c0ceb50dec19182c6e5a267741",
+      "source_state": "redirect",
+      "destination_sha256": "f2c3c21bf143afb078f62949ff676468bdcbdebd7f9284ba53d70415b221713a"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-semiconductor-manufacturing/01-pic-process-monitoring/problems.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/mit-manufacturing/01-pic-process-monitoring/problems.md",
+      "original_sha256": "c30e4c63878989b1dbea9afaa5b5d2929eb2efe37caa04c7731d696933c0717e",
+      "source_state": "redirect",
+      "destination_sha256": "c30e4c63878989b1dbea9afaa5b5d2929eb2efe37caa04c7731d696933c0717e"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-semiconductor-manufacturing/01-pic-process-monitoring/solutions.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/mit-manufacturing/01-pic-process-monitoring/solutions.md",
+      "original_sha256": "5daabd399ddd214efa97fb6882cbdf9a00d5c3a85d0c215e13c5b0733241477a",
+      "source_state": "redirect",
+      "destination_sha256": "5daabd399ddd214efa97fb6882cbdf9a00d5c3a85d0c215e13c5b0733241477a"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-semiconductor-manufacturing/README.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/mit-manufacturing/README.md",
+      "original_sha256": "48c58de15da81033d080f042365ed4ae041e2b46e635eb539583fc680cef2cd7",
+      "source_state": "redirect",
+      "destination_sha256": "d78283854c4d5cd1bcc821c6cce1eff4d8dea3a730d679f9ccb5e1aa56746040"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/mit-semiconductor-manufacturing/SOURCES.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/mit-manufacturing/SOURCES.md",
+      "original_sha256": "223457f0f5b24c354b787dfdcc50f55f66bd7f291696b8ebb3aced3591e1816b",
+      "source_state": "redirect",
+      "destination_sha256": "6ee819240e714fdb2541caf7a6f22aa8305500c6aa9f3a4ad519b53f1208144d"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/bu-ms/materials.md",
+      "destination_repo": "physics",
+      "destination": "notes/materials-science-engineering/bu-ms/materials.md",
+      "original_sha256": "6b189a2dd5c5e10f3df42f22ce6f7ea21e2e2dff6662d2cc16a0cd703fbbbc3b",
+      "source_state": "redirect",
+      "destination_sha256": "1332ad717eeeb8822309cecdf4377759543a34b06460060251ff95836541a77b"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/bu-ms/routes/materials.md",
+      "destination_repo": "physics",
+      "destination": "notes/materials-science-engineering/bu-ms/routes/materials.md",
+      "original_sha256": "1ecd68d61fb12dcdf9f295ce7bcca323468545d7bec38d325d1f4f51db885a1c",
+      "source_state": "redirect",
+      "destination_sha256": "9459c45e07963217d815b50d9d346d77423270b7703c00f80cc3af33d18436e9"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/bu-ms/routes/production.md",
+      "destination_repo": "physics",
+      "destination": "notes/materials-science-engineering/bu-ms/routes/production.md",
+      "original_sha256": "800b7015cd685c636d827f0712962a57d5a3cfa47c168943fd88716cbefc189f",
+      "source_state": "redirect",
+      "destination_sha256": "c0950b4a5a29f779124c4796afba03e983c2a966fecd49f9ff35ab6d3bb5d979"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/ucsb-metl/semiconductors.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/ucsb-metl/semiconductors.md",
+      "original_sha256": "5dd0cf61f2c9c133201662de8df27bcebc2e65def914c734d759ce1bf157942c",
+      "source_state": "redirect",
+      "destination_sha256": "3e822d0e4e10753dfa905ade23ea2e1032120680384e4a35ba728bcddc57d9a8"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/ucsb-metl/01-materials-and-device-fit/README.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/ucsb-metl/01-materials-and-device-fit/README.md",
+      "original_sha256": "de458e251f8b7a9b91f3a0b94b1695fb254dcd6b61995a7a18e87788a5076a4c",
+      "source_state": "redirect",
+      "destination_sha256": "76a864149a5e83b9952c0e52440a1093a9cf42e5b9e6f92a02192268e26aec63"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/ucsb-metl/01-materials-and-device-fit/notes.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/ucsb-metl/01-materials-and-device-fit/notes.md",
+      "original_sha256": "fa8ca51499fd55b03c43a97ef6ec3185a17582c118e594f82cd7e634a7a426b9",
+      "source_state": "redirect",
+      "destination_sha256": "82b256c46a3000d2ad54e6b1d2e36061539528ba1e09c39a3fbb189b7d320dd5"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/ucsb-metl/01-materials-and-device-fit/problems.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/ucsb-metl/01-materials-and-device-fit/problems.md",
+      "original_sha256": "f2ca91970a46eac471d23696e9d700f4e18df317936788e9660581cd161a6fa4",
+      "source_state": "redirect",
+      "destination_sha256": "f2ca91970a46eac471d23696e9d700f4e18df317936788e9660581cd161a6fa4"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "docs/ucsb-metl/01-materials-and-device-fit/solutions.md",
+      "destination_repo": "physics",
+      "destination": "notes/semiconductors/ucsb-metl/01-materials-and-device-fit/solutions.md",
+      "original_sha256": "bf1585fab36c7b538955bd2d57b270086af5b3a2e72ce3c48084f610452a7050",
+      "source_state": "redirect",
+      "destination_sha256": "bf1585fab36c7b538955bd2d57b270086af5b3a2e72ce3c48084f610452a7050"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "specialties/photonics/pic-fabrication/01-optical-loss-and-test/README.md",
+      "destination_repo": "experiments",
+      "destination": "programs/pic-fabrication/01-optical-loss-and-test/README.md",
+      "original_sha256": "e7dd21f41307dd1054d25c10e5bfa1d024bc9c608a787152e1dbacc3cdc9a7b7",
+      "source_state": "redirect",
+      "destination_sha256": "e9193f751508a6802575cddbbb0c088f265dc9e47545274ede7064e979c3a7b2"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "specialties/photonics/pic-fabrication/01-optical-loss-and-test/notes.md",
+      "destination_repo": "experiments",
+      "destination": "programs/pic-fabrication/01-optical-loss-and-test/notes.md",
+      "original_sha256": "7f50de784e89a5545f97a60dde05c423c0040c8e66ea9c47f53efc2d0bf5eb74",
+      "source_state": "redirect",
+      "destination_sha256": "7f50de784e89a5545f97a60dde05c423c0040c8e66ea9c47f53efc2d0bf5eb74"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "specialties/photonics/pic-fabrication/01-optical-loss-and-test/problems.md",
+      "destination_repo": "experiments",
+      "destination": "programs/pic-fabrication/01-optical-loss-and-test/problems.md",
+      "original_sha256": "2956fd33c1bc5f0d8f490a6752bdd39948e410c18b7787c501f38c31d402c8ef",
+      "source_state": "redirect",
+      "destination_sha256": "2956fd33c1bc5f0d8f490a6752bdd39948e410c18b7787c501f38c31d402c8ef"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "specialties/photonics/pic-fabrication/01-optical-loss-and-test/solutions.md",
+      "destination_repo": "experiments",
+      "destination": "programs/pic-fabrication/01-optical-loss-and-test/solutions.md",
+      "original_sha256": "32beae3879380f1adf5beb041ab83aec7f6abc1ea28a9478cdec89954f387509",
+      "source_state": "redirect",
+      "destination_sha256": "32beae3879380f1adf5beb041ab83aec7f6abc1ea28a9478cdec89954f387509"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "specialties/photonics/pic-fabrication/LEARNING-PATHS.md",
+      "destination_repo": "experiments",
+      "destination": "programs/pic-fabrication/LEARNING-PATHS.md",
+      "original_sha256": "c7d43ec618a9e7ee8f521d1a6f3f6315a2aabcb59b343fbfc09280def3db7142",
+      "source_state": "redirect",
+      "destination_sha256": "5f2055515fa9248f8b4ca7564aa64394116525822e348bbee1313700045b4b47"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "specialties/photonics/pic-fabrication/README.md",
+      "destination_repo": "experiments",
+      "destination": "programs/pic-fabrication/README.md",
+      "original_sha256": "2c06816a55157cbb4938a259612e93e7ef901f19e3e456d0a943a4ccb2409649",
+      "source_state": "redirect",
+      "destination_sha256": "9f5c1c4bbb0a0341dc0adbbdc684140b6ad806f53ae7b86428df9c6995833d9a"
+    },
+    {
+      "source_repo": "quantum",
+      "source": "specialties/photonics/pic-fabrication/SOURCES.md",
+      "destination_repo": "experiments",
+      "destination": "programs/pic-fabrication/SOURCES.md",
+      "original_sha256": "b0402cca807197ad0298648f12f699244606198a670d4dc334d7b362ac8784fe",
+      "source_state": "redirect",
+      "destination_sha256": "639b502be8f50672b990b6a9a70e71fd96addbc315c88660de5f1655061ec928"
+    }
+  ],
+  "notes": [
+    "Ownership migration only; learner event dates and positions are preserved.",
+    "Existing math proof lesson is selected; earlier physics lesson is an optional source variant.",
+    "Historical mixed logs remain provenance; moved streams have one current owner."
+  ],
+  "status": "applied",
+  "stream_transfers": [
+    {
+      "source_repo": "physics",
+      "destination_repo": "math",
+      "ids": [
+        "algebra-thin-lens-practice",
+        "mit-linear-algebra-practice",
+        "mit-ode",
+        "probability-book",
+        "probability-local-reading",
+        "probability-video"
+      ]
+    },
+    {
+      "source_repo": "physics",
+      "destination_repo": "experiments",
+      "ids": [
+        "thorlabs-kit-safety-practice"
+      ]
+    },
+    {
+      "source_repo": "quantum",
+      "destination_repo": "physics",
+      "ids": [
+        "semiconductor-physics"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "repository": "math",
+      "source": "external-courses/mit-18-06sc-linear-algebra.md",
+      "destination": "external-courses/mit-18-06-linear-algebra.md",
+      "original_sha256": "5fbc32ddf3e87ded189ae62246e810f7ce04a9cde9f69e8c5618bccd9a926652",
+      "reason": "Same 2011 Scholar course; earlier full record and 25:30 checkpoint preserved in canonical record."
+    }
+  ],
+  "preserved_streams": [
+    {
+      "id": "rice-waves",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "5837651827e5d3c4cad2b6067a0daca95ddba64041e7178ee55a94209cfcfb8e"
+    },
+    {
+      "id": "cu-optical-design",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "13c8894e444fb5d944baea0f0ae7a4d1e9b7dfcf0c260a887f4d12d46f17e7f4"
+    },
+    {
+      "id": "cu-active-devices",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "2e70d8ec85adfa1c3421bffbeb87e576731420a89271d0130bad406d46da5f18"
+    },
+    {
+      "id": "cu-engineering-quantum",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "906522d3ee6a57e03c9df55e672a4f1ab64f52d2a93bea187f52818e93f9d512"
+    },
+    {
+      "id": "probability-video",
+      "source_repo": "physics",
+      "owner": "math",
+      "evidence_fields_sha256": "eb8505e3fc00176c7053807778013e96d4c1bd791b0ec92de9518043803f5938"
+    },
+    {
+      "id": "probability-book",
+      "source_repo": "physics",
+      "owner": "math",
+      "evidence_fields_sha256": "dcba78e4f187f19e704560b0cb70752dcad688ccf78f6a687752457a56c1ab9b"
+    },
+    {
+      "id": "asu-materials",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "b95e4aa8bac9b23452bd4dae785ae3a8cd197f2f93249886a54f1a65648cc5ad"
+    },
+    {
+      "id": "asu-materials-video",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "4d99a0f8f999a4e105721f35ee9a603bb719ef05e0ef2300f75838374088e161"
+    },
+    {
+      "id": "single-photon",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "5ed5829ee9a7e9ca4099d04f5cf4fe31c8bc2031684ee77f9e3d9ae360d4ad01"
+    },
+    {
+      "id": "cu-quantum-problem",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "55099854eb389d2ebf4941869db57e3d14e27e0624c370c6dcd54c0e9d9a0236"
+    },
+    {
+      "id": "sun-field-guide",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "3ec3c4bf7d802e54f493936b0bdeecc064256b8969f6c02ab2fe67f7f85bc873"
+    },
+    {
+      "id": "griffiths-example",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "f966bf5ee3b2aea0a5a19766654c44e26f3399b94e7e91365cc92c800f4c6de4"
+    },
+    {
+      "id": "mit-chemistry",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "1c736ac659a8060a02161489d3e8b99ae23c48443478668ce0a7b29e998eae16"
+    },
+    {
+      "id": "mit-ode",
+      "source_repo": "physics",
+      "owner": "math",
+      "evidence_fields_sha256": "1440bebbd26de9a356998a835b94f8055c9f63fc0b5556474d26d9e34726ff52"
+    },
+    {
+      "id": "optics-readiness",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "f74616e29426e891f51ccab70031b64697d61bf81246bc7601d64352444279ee"
+    },
+    {
+      "id": "americom-math",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "193b4862add9537394681d2f575550b6ea9084ca750602299b0a0782740d2465"
+    },
+    {
+      "id": "mit-mechanics",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "eee5e123da33ac158a77a3bd279ad78b48fd9703214fc648fd0fb1f643dc88b0"
+    },
+    {
+      "id": "mit-resonance-video",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "c56c7a2ef66554c95063840907cf51debae52e22e8c9ff0e7dbd5b7d4130ef70"
+    },
+    {
+      "id": "cu-thermodynamics-video",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "7a54fdb2637777d5653216ab87da041883c591f63df1dcbd89bb1938ce4fdca1"
+    },
+    {
+      "id": "daily-statistical-thermodynamics-book",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "d5fd73222e0a5f5a695e17caa1db20f136ebe649f099df1e3837a634be4ae039"
+    },
+    {
+      "id": "roychoudhuri-nature-of-light-2008",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "4a154d02ef4cfc96fe492d7db48f8a7ece19cda155edbffe36e485cfb444c02e"
+    },
+    {
+      "id": "mit-relativity-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "cd89e8e55c942d30f5a70b3841de927518af1489979f995e96787954a434bae5"
+    },
+    {
+      "id": "wolfram-w1-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "5e043eb088af499821155c6c48555ad8231d631e7344136b215faa9456bb0c97"
+    },
+    {
+      "id": "probability-local-reading",
+      "source_repo": "physics",
+      "owner": "math",
+      "evidence_fields_sha256": "771d16854c13f590e80a28dcfdb0091dd6d1ffcee9f2233212d76826154d53d2"
+    },
+    {
+      "id": "single-photon-emission-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "796540f94c6b991161d2fceffd06bc394b3af05a6f2d46ab486efd1d1b0040a6"
+    },
+    {
+      "id": "two-photon",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "d385b07bd3b14c1f2ef533fd6059101f90f07b3494397b8f9bc64925d7041f4e"
+    },
+    {
+      "id": "gu1-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "818437735101790976021fd6037c299f8bc72db212121a2b9d457a99952a6fa0"
+    },
+    {
+      "id": "gu-paper-reading",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "1f02e8765d27dbe6f9700913933eb15db20e9fa7ca5ed3ccf91eafacbf35f539"
+    },
+    {
+      "id": "gu-transcript-reading",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "b6722b41dc381ccc3dbd7b485f5a419f27ec459aa8cd01668851141dce1c9c15"
+    },
+    {
+      "id": "mit-chemistry-lecture-2",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "39ecfe2af4cbe95a9938b44a2ad2d11a5a344b0b7e0e2d2f67c818178e8de2d2"
+    },
+    {
+      "id": "oca-telescope-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "616125b96bbee9cd0e80d0a9071139a5a3919ab82613875babd6621127bcad82"
+    },
+    {
+      "id": "mit-em-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "8262c86eb451a1d0883803786c18cbdb836d4ae604e1f08aa9f761ebf1895998"
+    },
+    {
+      "id": "single-photon-power-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "09b366789fd74c0ad13f4a10504e2629f7ff49bf707fe592f1939f8f46d208bb"
+    },
+    {
+      "id": "mit-linear-algebra-practice",
+      "source_repo": "physics",
+      "owner": "math",
+      "evidence_fields_sha256": "269081c58f91c499248e2cd16a42df0ba362456b7a27facba9b1b73165d1ecdf"
+    },
+    {
+      "id": "mit-6-002-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "e3e3307d9e078eebac131c231e2ad47b92d6bed5553dd9a296073442d3961c30"
+    },
+    {
+      "id": "thorlabs-kit-safety-practice",
+      "source_repo": "physics",
+      "owner": "experiments",
+      "evidence_fields_sha256": "ace8215dcfa437c0fa8c998925e5fd4153bdc0f2b27afe8bcb3376f0285553df"
+    },
+    {
+      "id": "sun-field-guide-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "4f03e52b1f3942271dfa6da56d8f2d5c41c2d4a5efff67d84c1f1477a43b4e21"
+    },
+    {
+      "id": "algebra-thin-lens-practice",
+      "source_repo": "physics",
+      "owner": "math",
+      "evidence_fields_sha256": "4c5f0cbfff5d0758153ba3a6a9ccac6095c290d8fd3344b311b95f99477fd71b"
+    },
+    {
+      "id": "thorlabs-laser-alignment-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "81c3163c059aad4737f7a37bd88a9f563f928582a24ee750c19aad1a066e9774"
+    },
+    {
+      "id": "monte-carlo-estimators-practice",
+      "source_repo": "physics",
+      "owner": "physics",
+      "evidence_fields_sha256": "a4862efd0e074393e0bdf333951297202091ca389917e78711743f014aa0d385"
+    },
+    {
+      "id": "semiconductor-physics",
+      "source_repo": "quantum",
+      "owner": "physics",
+      "evidence_fields_sha256": "0fd846c4b20e36b16a8ba275e7c0f1c8ef58c5ea919ef8b6ba495bb26e104ae3"
+    },
+    {
+      "id": "google-qec",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "f995783c46d7f79c4da56dc5ec07b8c5db21a9df07a1c4f60b0f4fc45884211c"
+    },
+    {
+      "id": "fpga-design",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "6f7f3f2b10ad4dac41dbb421df0fb4425282a5512b68dcebe0c6afad818347fd"
+    },
+    {
+      "id": "reinforcement-learning",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "c2f9bbda1e321de7ac63bfe4397208a4c2fcd08d086da7e84723402ed511aa5b"
+    },
+    {
+      "id": "hpc-linux",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "ca54f2af6be35efa563e3cb7982996a0b99552ffabaf3a6e9152fa5e2ddb6edf"
+    },
+    {
+      "id": "gpu-concurrency",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "db9a6099372e6c0547166073bff440d5f5f3274bc96aed99c73f020f3630bbf6"
+    },
+    {
+      "id": "complex-amplitudes",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "6ee0c1a3c379cb2dbfdb8c847e926be6411027950014745ceeff4f969e623efa"
+    },
+    {
+      "id": "fire-opal-a0",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "8fe43cc0c7f1c818eb58733391dcbafa3202ae0aa8b687ba32120617759fe9aa"
+    },
+    {
+      "id": "qdw-orientation",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "b72b436b135d80ed269a7322529db9a72bb5bbe631cc64319b2dfc4a3193b550"
+    },
+    {
+      "id": "d-wave-ocean-introduction",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "7386371c86cea9d0f76c64c4f39441e5029d08efc2a63aa901abcd3c171218cf"
+    },
+    {
+      "id": "classical-repetition-practice",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "b7d270510253453ada74decf36816538e108057947495fec1b5c237053a65268"
+    },
+    {
+      "id": "pennylane-gradients",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "d72591ae29327297ecf5052d85637d6062e2f812a0390ed0e38f2dd7b683b2af"
+    },
+    {
+      "id": "tensor-products-bell",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "b24e297a1432f68abe36edb1a01c91ca58758c923b99b5a8484abdebadd09d9f"
+    },
+    {
+      "id": "qdw-kickoff-video",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "ffa4e479bc5c4d340679554eb0dfba7e55c5e42a16c8800e80a74e779d4f6bfa"
+    },
+    {
+      "id": "aps-orbit-qubits",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "9a0bf972b5f0c00b085a5ca9e8cc782d7e3c09d9125e1744761c7c3efa779e27"
+    },
+    {
+      "id": "aps-integrated-memory",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "f3db3501d114e1c25e7ea181cfbb840627cfc84ce051fecb3a80605e7e3d4de4"
+    },
+    {
+      "id": "guppy-estimand",
+      "source_repo": "quantum",
+      "owner": "quantum",
+      "evidence_fields_sha256": "04b5dcfcdfeeb4259009bcb90ff9d38ffd42675c893bb0c9af31bc9d5815fe61"
+    }
+  ]
+}

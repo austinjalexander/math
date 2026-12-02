@@ -28,3 +28,13 @@ Next task: evaluate both $(2k+1)^2$ and $4k^2+4k+1$ at $k=-2$, showing signed-in
 ### Assessment and reflection
 
 This was an informal prerequisite question, not the module exit assessment. No timed pass or learner reflection is recorded. Topic gates remain unchecked. No review date has been agreed.
+
+## December 1, 2026 — pause checkpoint
+
+The learner requested a pause and a written record of where to resume. No additional mathematical attempt was submitted with this request.
+
+- **Last completed work:** the October 27 expansion above, correctly deriving $(2k+1)^2=4k^2+4k+1$ with intermediate steps. The original handwriting and feedback remain linked above.
+- **Exact pending prompt:** “Evaluate both $(2k+1)^2$ and $4k^2+4k+1$ at $k=-2$. Show your arithmetic for each.” This checks substitution and signed-integer arithmetic. It has been presented but not answered in this chat.
+- **Resume procedure:** present the pending prompt and wait for the learner's work, keeping its answer closed. Grade that attempt before deciding whether further prerequisite repair is needed or proceeding to statements and direct proofs.
+- **Evidence limits:** one correct expansion supports that specific algebra skill. Overall prerequisite readiness is still being checked; no exit assessment, elapsed assessment time, or learner reflection has been supplied. No topic completion is recorded.
+- **Pause status:** study paused; no return date or reminder requested. Category theory materials added elsewhere in the repository are preparation, not a replacement for this session's pending question or evidence of learner progress.

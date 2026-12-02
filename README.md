@@ -17,7 +17,8 @@ This repository follows the learning approach used in the sibling `physics` repo
 - [Calculus and linear algebra](notes/phase-2-calculus-linear-algebra/README.md): differential/integral/multivariable/vector calculus and linear algebra.
 - [Engineering and applied mathematics](notes/phase-3-engineering-applied/README.md): differential equations, transforms, PDEs, numerical methods, optimization, and control.
 - [Analysis, probability, and statistics](notes/phase-4-analysis-probability/README.md): real/complex analysis, probability, inference, measure, and stochastic processes.
-- [Abstract structures](notes/phase-5-abstract-structures/README.md): proof-based linear algebra, groups, rings/fields, topology, and number theory.
+- [Abstract structures](notes/phase-5-abstract-structures/README.md): proof-based linear algebra, groups, rings/fields, topology, number theory, and category theory.
+- [Category theory](notes/phase-5-abstract-structures/category-theory/README.md): a shared core with programming, applied, and pure mathematics branches; the first module is authored and later units are planned.
 - [Advanced connections](notes/phase-6-advanced-connections/README.md): geometry, functional analysis, dynamics, algorithms/information, and independent projects.
 
 Phases organize subjects; their prerequisites determine the learning order. Abstract mathematics can begin before the applied path is finished.
@@ -69,3 +70,19 @@ Keep mathematical derivations here and link application-specific experiments fro
 ## License
 
 [MIT](LICENSE). External resources remain under their own licenses; links do not relicense their content.
+
+## Related repositories and ownership
+
+- [Physics](../physics/README.md)
+- [Quantum](../../nicewrk/quantum/README.md)
+- [Experiments](../../nicewrk/experiments/README.md)
+
+Use [the repository boundaries](docs/REPOSITORY_BOUNDARIES.md) and
+[transfer manifest](docs/repository-transfers.json) for canonical homes.
+
+## Resume mathematics
+
+Open [the mathematics dashboard](learning/dashboard.html). It preserves the
+current direct-proofs pause and incoming math streams with independent dates
+and evidence. [Tracking guide](docs/LEARNING_DASHBOARD.md). The earlier physics
+proof problem set is an optional variant; the existing math lesson remains primary.

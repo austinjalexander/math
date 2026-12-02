@@ -54,7 +54,7 @@ def repository_files(root: Path):
 def heading_ids(text: str) -> set[str]:
     """GitHub-style anchors for the plain headings used in this repository."""
     seen: dict[str, int] = {}
-    anchors = set()
+    anchors = set(re.findall(r'id="([^"]+)"', text))
     for line in text.splitlines():
         match = re.match(r"^#{1,6} (.+?)\s*#*\s*$", line)
         if not match:
@@ -93,12 +93,17 @@ def archive_errors(root: Path) -> list[str]:
 
 def link_errors(root: Path) -> list[str]:
     errors = []
+    manifest = root / "docs/repository-transfers.json"
+    registry = json.loads(manifest.read_text()) if manifest.is_file() else {}
+    peers = [(root / value["checkout"]).resolve()
+             for name, value in registry.get("repositories", {}).items()
+             if name != registry.get("repository")]
     for path in repository_files(root):
         if path.suffix not in {".md", ".mdc"}:
             continue
         # Fenced command examples can contain illustrative, non-link paths.
         body = re.sub(r"```.*?```", "", path.read_text(), flags=re.S)
-        for target in re.findall(r"\[[^\]\n]+\]\(([^)\n]+)\)", body):
+        for target in re.findall(r"\[[^\]\n]+\]\((<[^>]+>|[^)\n]+)\)", body):
             parsed = urlsplit(target.strip("<>"))
             if parsed.scheme or parsed.netloc:
                 continue
@@ -106,8 +111,18 @@ def link_errors(root: Path) -> list[str]:
             try:
                 destination.relative_to(root.resolve())
             except ValueError:
-                errors.append(f"link leaves repository: {path.relative_to(root)} -> {target}")
-                continue
+                peer = next((p for p in peers if destination.is_relative_to(p)), None)
+                library = Path.home() / "Dropbox/1_Studies/1_STEM"
+                if destination.is_relative_to(library):
+                    if not library.is_dir():
+                        continue
+                    peer = library
+                if peer is None:
+                    errors.append(f"link leaves registered repositories: {path.relative_to(root)} -> {target}")
+                    continue
+                # Peer checkouts are optional. The boundary checker --peers audits them.
+                if not peer.is_dir():
+                    continue
             if not destination.exists():
                 errors.append(f"broken link: {path.relative_to(root)} -> {target}")
             elif parsed.fragment and destination.suffix == ".md":
@@ -122,7 +137,7 @@ def configuration_errors(root: Path) -> list[str]:
         return errors
     if "@AGENTS.md" not in (root / "CLAUDE.md").read_text():
         errors.append("CLAUDE.md must import @AGENTS.md")
-    for name in SKILLS:
+    for name in sorted(p.name for p in (root / ".agents/skills").iterdir() if p.is_dir()):
         folder = root / ".agents/skills" / name
         source = folder / "SKILL.md"
         if not source.is_file():
@@ -149,13 +164,14 @@ def configuration_errors(root: Path) -> list[str]:
         if not path.is_file() or any(snippet not in path.read_text() for snippet in snippets):
             errors.append(f"missing or incorrect Cursor adapter: {name}")
     curriculum = (root / "docs/CURRICULUM.md").read_text()
-    planned = re.findall(r"^### ([1-6][a-e]) ", curriculum, re.M)
+    planned = re.findall(r"^### ([1-6][a-z]) ", curriculum, re.M)
     tracked = re.findall(
-        r"^- \[[ x]\] \*\*([1-6][a-e])\*\*", (root / "PROGRESS.md").read_text(), re.M
+        r"^- \[[ x]\] \*\*([1-6][a-z])\*\*", (root / "PROGRESS.md").read_text(), re.M
     )
     expected = {f"{phase}{letter}" for phase in range(1, 7) for letter in "abcde"}
-    if set(planned) != expected or len(planned) != 30 or sorted(planned) != sorted(tracked):
-        errors.append("curriculum and progress must contain the same 30 unique topic IDs")
+    expected.add("5f")
+    if set(planned) != expected or len(planned) != 31 or sorted(planned) != sorted(tracked):
+        errors.append("curriculum and progress must contain the same 31 unique topic IDs")
     profile = (root / "docs/agents/PROFILE.md").read_text()
     match = re.search(r"Reference module: `([^`]+)`", profile)
     if not match:
@@ -269,7 +285,7 @@ def main() -> int:
                 print(f"ERROR: {error}", file=sys.stderr)
             return 1
         print(
-            "OK: 30 topic gates, five skills, local links, aligned assessment, and archive hashes"
+            "OK: 31 topic gates, local skills, local links, aligned assessment, and archive hashes"
         )
         return 0
     except (OSError, ValueError, KeyError, TypeError) as error:

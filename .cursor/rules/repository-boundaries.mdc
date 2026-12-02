@@ -1,0 +1,9 @@
+---
+description: Route learning content and investigations to their canonical repository
+alwaysApply: true
+---
+
+@docs/REPOSITORY_BOUNDARIES.md
+
+Use the local repository-handoff skill when routing resources or consolidating
+overlapping records. Keep this adapter thin; policy lives in shared repo docs.

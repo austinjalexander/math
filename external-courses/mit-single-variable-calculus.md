@@ -44,3 +44,9 @@ The bookmarks and diagnostic response document historical study activity. Eviden
 - **Later sequence.** Continue to polar coordinates, then use Unit 2 for improper integrals, convergence and Taylor series. Compare a Taylor approximation with the original function at two distances from the expansion point and state the range where it meets a declared error tolerance.
 
 The 1A derivative page loaded in the November 13 public check. Selected 1B and 1C lesson fetches failed. Use the outline labels or the OCW practice. The checkpoints above are planned options. The historical resume points remain in the activity section.
+
+## Related edition
+
+See [the physics-origin companion record](mit-18-01-single-variable-calculus.md) for its distinct video/written
+editions and guided practice. Preserve each edition’s resume points; this link
+does not establish a second course allocation or new study.
